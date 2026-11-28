@@ -4,6 +4,31 @@ Proyecto final IIC3800. Clasificación de condiciones de escucha (italiano, espa
 a partir de conectividad de EEG (PLV y DTF), con regresión logística y redes neuronales de grafos (GATv2, HeteroGAT,
 BrainGB) y LaBraM.
 
+Este proyecto se realizó con uso de Claude Code (Opus 5.5, esfuerzo medio) para la elaboración de código. La formulación
+teórica de las diferentes partes del proyecto, planteamiento de las hipótesis, y posibles interpretaciones se realizaron
+de manera externa (basado en conocimiento propio, conocimientos del curso, y con ayuda parcial de Claude Desktop Opus 5.5, 
+esfuerzo medio, principalmente usado para la búsqueda de bibliografía, y de proyectos similares). De esta manera, se 
+mantiene autonomía a Claude Code, y solo es usado para ahorrar tiempo de programación, y poder monitorear errores de 
+códigos que tardan horas en correr.
+
+> Este documento detalla las diferentes consideraciones para correr el código del informe final, y posiblemente el resto
+> del repositorio. En caso de no querer leer el README completo, para correr los códigos usados para la entrega final,
+> debería bastar correr los siguientes comandos en la consola del entorno de MNE. Considere que esto descargará algunas
+> librerías al entorno, repositorios de GitHub (~500MB), se crearán los tensores de datos (~200GB), y se correrán y
+> tabularán los modelos descritos (un total de ~8h de cómputo con GPU mi RTX4050, paralelizando donde es posible).:
+
+```
+pip install requirements_gnn.txt
+mkdir external
+pushd external
+git clone https://github.com/HennyJie/BrainGB.git
+git clone https://github.com/935963004/LaBraM.git
+popd
+python -m ncc_utils.final_run --queue data
+python -m ncc_utils.final_run --chain lr labram gat braingb restrict hgat restrict_hgat
+python -m ncc_utils.final_tables
+```
+
 ## 1. Entorno
 
 El proyecto usa la instalación de **MNE-Python (Python 3.13)** como base, más un entorno virtual que agrega PyTorch
@@ -51,7 +76,7 @@ automáticamente al cargar, en `ncc_utils/data_io.py`:
 
 Para cambiar el umbral o los sujetos, basta con editar esas dos constantes.
 
-## 3. Ejecutar la batería final
+## 3. Ejecución de códigos para la entrega final
 
 ### 3.1 Rutas a ajustar
 
@@ -60,20 +85,23 @@ hay que apuntar estas constantes a carpetas del equipo propio, por ejemplo dentr
 
 | Archivo | Constante | Qué es | Sugerencia |
 |---|---|---|---|
-| `ncc_utils/final_data.py` | `OUT` | salidas de la batería final (~17 GB) | `"output/final"` |
+| `ncc_utils/final_data.py` | `OUT` | carpeta con las salidas de los códigos (~17 GB) | `"output/final"` |
 | `ncc_utils/final_data.py` | `DATA_DIR` | datos `.set` | `"data"` (si la ruta no existe, ya cae en `data/` automáticamente) |
-| `ncc_utils/final_data.py` | `GNN_SPLIT` | partición fija entre sujetos (ver 3.2) | `"output/gnn/subject_split.json"` |
+| `ncc_utils/final_data.py` | `GNN_SPLIT` | partición fija para la comparación | `"output/gnn/subject_split.json"` |
 | `ncc_utils/final_data.py` | `SFP` | posiciones de electrodos | `"data/GSN-HydroCel-129.sfp"` |
 | `ncc_utils/final_labram.py` | `LABRAM_DIR` | repositorio de LaBraM | `"external/LaBraM"` |
-| `ncc_utils/gnn_data.py` | `OUT`, `EXTERNAL` | salidas de la batería GNN anterior y repositorios externos (la batería final lee de aquí el vocabulario de LaBraM) | `"output"`, `"external"` |
+| `ncc_utils/gnn_data.py` | `OUT`, `EXTERNAL` | salidas de GNN anterior y repositorios externos (LaBraM y BrainGB) | `"output"`, `"external"` |
 
 Las rutas relativas se resuelven desde la raíz del proyecto, que es desde donde se deben ejecutar los comandos.
 
 ### 3.2 Dependencias externas
 
-- **LaBraM:** clonar el repositorio oficial (<https://github.com/935963004/LaBraM>) en la carpeta de `LABRAM_DIR`.
+- **LaBraM:** clonar el [repositorio oficial](https://github.com/935963004/LaBraM) en la carpeta external.
   El código usa `modeling_finetune.py`, `utils.py` (vocabulario de electrodos) y el checkpoint
   `checkpoints/labram-base.pth`.
+- **BrainGB:** clonar el [repositorio oficial](https://github.com/HennyJie/BrainGB) en la carpeta de external.
+  No se usa de manera explícita, dado que el repositorio no cuenta con pesos preentrenados, sino que define únicamente
+  una estructura de red.
 - **Partición entre sujetos:** la batería final reutiliza la partición de la batería GNN anterior (semilla 42;
   prueba: 01, 14, 16; validación: 03, 15). Si `GNN_SPLIT` no existe, se genera con:
 
@@ -93,12 +121,17 @@ python -m ncc_utils.final_tables
 
 1. **Datos** (~15 min con GPU): cachés de EEG, tensores PLV/DTF de los 84 registros, medias por sujeto y
    particiones. Conviene ejecutarlo solo: compartir la GPU con un entrenamiento puede saturar la memoria y dejar
-   ambos procesos detenidos sin error.
-2. **Modelos** (~6–8 h con GPU): las 2012 corridas, en el orden de las colas indicadas. Se puede lanzar el mismo
+   ambos procesos detenidos sin error. NOTA: este primer código genera ~200GB de espacio, así que es necesario
+   tener almacenamiento disponible para correrlo (y por consecuencia los códigos siguientes). El grosor de esto
+   son los tensores de PLV y DTF. Intenté realizarlo en memoria o de manera dinámica (ir eliminando los archivos
+   una vez ya son usados), pero aumentaba drásticamente los tiempos de cómputo, ya que el código debería, para
+   cada modelo, calcular uno o más de estos tensores, luego correr el código que depende de ellos, y descartarlos
+   (aún cuando serían útiles por otros modelos).
+3. **Modelos** (~6–8 h con GPU): las 2012 corridas, en el orden de las colas indicadas. Se puede lanzar el mismo
    comando en dos terminales para usar dos trabajadores; cada grupo de corridas lo toma uno solo (archivos de
    bloqueo en `OUT/locks`). También se puede filtrar por partición y tarea con `cola:partición:tarea`, por ejemplo
    `gat:across:itfw_spfw`.
-3. **Tablas:** CSV de resultados en `OUT/tables/`.
+4. **Tablas:** CSV de resultados en `OUT/tables/`.
 
 Todo es reanudable: las corridas con `metrics.json` y los grupos con `.done` se saltan. Si un proceso se interrumpe
 y deja un archivo `.lock2` huérfano, se puede borrar o usar `--reclaim`. Para repetir desde cero, basta con cambiar
@@ -107,9 +140,16 @@ y deja un archivo `.lock2` huérfano, se puede borrar o usar `--reclaim`. Para r
 Cada archivo `ncc_utils/final_*.py` comienza con un docstring con sus decisiones de diseño. El registro detallado
 de la batería (decisiones, problemas y estado) está en `notes/final_notes.md`.
 
-## 4. Otras partes del proyecto
+## 4. Versiones de anteriores del proyecto
+Se decidió crear un flujo único para el proyecto final, con el fin de asegurar que todos los modelos tengan la misma
+estructura (lean el mismo tipo de datos, tengan los mismos supuestos, etc.). Estos son los archivos final_*.py.
 
-### `ncc_utils/` (no usados por la batería final)
+Esto significa que todos los otros archivos en ncc_utils, así como los jupyter notebooks fueron usados para versiones 
+anteriores del proyecto. Se mantienen en el proyecto por completitud, pero no fueron ejecutadas ni utilizadas para 
+los resultados del informe final.
+
+
+### `ncc_utils/` (no usados para el batch final)
 
 | Archivo | Contenido |
 |---|---|
@@ -144,7 +184,17 @@ de la batería (decisiones, problemas y estado) está en `notes/final_notes.md`.
 
 ### Otras carpetas
 
-- `notes/`: instrucciones, notas de trabajo (`gnn_notes.md`, `final_notes.md`) y presentaciones parciales.
+- `notes/`: Contiene tres cosas.
+  Primero, los archivos que realicé para la presentación parcial (el ppt propiamente tal).
+  Segundo, instrucciones para Claude Code. Al realizarlo en un archivo externo, puedo leerlo e iterarlo de manera externa.
+  Esto me asegura que aquello que genere Claude Code sea lo que yo definí, y poder entenderlo, justificarlo, y haberlo
+  planteado yo, por lo que Claude se encargaría únicamente de escribir el código descrito en esos archivos.
+  Tercero, archivos de notas de trabajo. Estos los genera Claude Code al terminar un batch de trabajo. Esto me permite
+  evaluar rápidamente los resultados, y posibles decisiones que tomó Claude sin mi aprobación explícita (en caso de haber
+  sido impreciso en los archivos de instrucciones), para poder iterar y lograr lo que en verdad buscaba realizar.
 - `report/`: informe en LaTeX.
-- `example/`: código de ejemplo del curso.
-- `directory_weight.py`: utilidad para listar los archivos de una carpeta agrupados por tipo y tamaño.
+- `example/`: código de ejemplo del curso, principalmente para DTF.
+- `directory_weight.py`: utilidad para listar los archivos de una carpeta agrupados por tipo y tamaño, el cual fue
+  usado en un checkeo que hice. Algunos resultados generaban datos del mismo peso entre categorías, y quería revisar
+  que eso no fuese una regla general (puesto que podría implicar que extraje mal los datos). Esto resultó solo ocurrir
+  para el sujeto 01, y a lo largo de tres categorías (exactamente las que estaba revisando).
