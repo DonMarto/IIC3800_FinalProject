@@ -1,0 +1,16 @@
+{
+  "id": 16,
+  "key": "16_it_vs_sp_9roi",
+  "title": "it vs sp (fw), 9 ROIs",
+  "question": "Q1",
+  "primary_test": "fw",
+  "best_model": "SDTF+SPLV",
+  "bacc": 0.5303314285714287,
+  "chance": 0.5,
+  "p": 0.06986027944111776,
+  "good": false,
+  "n_good": 0,
+  "other_good": [],
+  "seconds": 6.262178000004496,
+  "headline": "SDTF+SPLV fw bacc=0.530 (chance 0.50), p=0.0699"
+}

@@ -1,0 +1,29 @@
+{
+  "id": 29,
+  "name": "it_vs_sp_global_plv",
+  "key": "29_it_vs_sp_global_plv",
+  "title": "it vs sp (fw), global PLV",
+  "question": "Q1",
+  "rationale": "Static whole-epoch PLV (one value per condition), independent of windowing.",
+  "train": {
+    "itfw": "it",
+    "spfw": "sp"
+  },
+  "tests": {
+    "fw": {
+      "itfw": "it",
+      "spfw": "sp"
+    }
+  },
+  "features": "global_plv",
+  "windows": "all",
+  "transform": null,
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "loso",
+  "time_bins": null,
+  "models": [
+    "SPLV"
+  ],
+  "n_permutations": 500
+}

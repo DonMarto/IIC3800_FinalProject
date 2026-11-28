@@ -1,0 +1,41 @@
+{
+  "id": 10,
+  "name": "dir_train_spja_test_it",
+  "key": "10_dir_train_spja_test_it",
+  "title": "fw vs bw: train sp+ja, test it",
+  "question": "Q3",
+  "rationale": "Leave-one-language-out: a direction signature learned only on foreign languages, tested on the native one.",
+  "train": {
+    "spfw": "fw",
+    "spbw": "bw",
+    "jafw": "fw",
+    "jabw": "bw"
+  },
+  "tests": {
+    "it": {
+      "itfw": "fw",
+      "itbw": "bw"
+    },
+    "sp": {
+      "spfw": "fw",
+      "spbw": "bw"
+    },
+    "ja": {
+      "jafw": "fw",
+      "jabw": "bw"
+    }
+  },
+  "features": "base",
+  "windows": "all",
+  "transform": null,
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "loso",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

@@ -1,0 +1,16 @@
+{
+  "id": 30,
+  "key": "30_it_vs_sp_within",
+  "title": "it vs sp (fw), within-subject decoding",
+  "question": "Q1",
+  "primary_test": "fw",
+  "best_model": "SDTF+SPLV",
+  "bacc": 0.7713612857142856,
+  "chance": 0.5,
+  "p": 0.001996007984031936,
+  "good": true,
+  "n_good": 3,
+  "other_good": [],
+  "seconds": 2.0607319999980973,
+  "headline": "SDTF+SPLV fw bacc=0.771 (chance 0.50), p=0.002"
+}

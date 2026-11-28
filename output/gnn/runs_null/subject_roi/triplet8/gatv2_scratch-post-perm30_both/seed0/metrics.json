@@ -1,0 +1,42 @@
+{
+ "n_test": 6,
+ "accuracy": 0.3333333333333333,
+ "balanced_accuracy": 0.3333333333333333,
+ "auc": 0.5555555555555556,
+ "per_subject_accuracy": {
+  "05": 0.0,
+  "11": 0.0,
+  "14": 1.0
+ },
+ "model": "gatv2",
+ "variant": "scratch",
+ "measure": "both",
+ "level": "subject",
+ "space": "roi",
+ "split": "triplet8",
+ "seed": 0,
+ "tag": "post-perm30",
+ "seconds": 1.6,
+ "n_train": 22,
+ "n_val": 0,
+ "n_edges": 20,
+ "n_nodes": 5,
+ "epochs_run": 150,
+ "config": {
+  "epochs": 150,
+  "batch_size": 32,
+  "lr": 0.001,
+  "weight_decay": 0.001,
+  "hidden": 32,
+  "heads": 2,
+  "dropout": 0.4,
+  "permute": 30,
+  "window": "post"
+ },
+ "test_subjects": [
+  "05",
+  "11",
+  "14"
+ ],
+ "trainable_params": 5858
+}

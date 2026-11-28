@@ -1,0 +1,43 @@
+{
+  "id": 34,
+  "name": "fw_vs_bw_paired_6bands",
+  "key": "34_fw_vs_bw_paired_6bands",
+  "title": "Scheme 23 with 6 frequency bands",
+  "question": "Q3",
+  "rationale": "Replication of 23 with a different feature construction (split theta / beta): is the sp effect tied to the 4-band definition?",
+  "train": {
+    "itpos": "fw-bw",
+    "sppos": "fw-bw",
+    "japos": "fw-bw",
+    "itneg": "bw-fw",
+    "spneg": "bw-fw",
+    "janeg": "bw-fw"
+  },
+  "tests": {
+    "it": {
+      "itpos": "fw-bw",
+      "itneg": "bw-fw"
+    },
+    "sp": {
+      "sppos": "fw-bw",
+      "spneg": "bw-fw"
+    },
+    "ja": {
+      "japos": "fw-bw",
+      "janeg": "bw-fw"
+    }
+  },
+  "features": "fine",
+  "windows": "all",
+  "transform": "paired_diff",
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "loso",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

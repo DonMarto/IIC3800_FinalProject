@@ -1,0 +1,41 @@
+{
+ "n_test": 185,
+ "accuracy": 0.5351351351351351,
+ "balanced_accuracy": 0.5351215521271622,
+ "auc": 0.5582047685834503,
+ "per_subject_accuracy": {
+  "01": 0.5263157894736842,
+  "14": 0.5806451612903226,
+  "16": 0.5
+ },
+ "subject_vote_accuracy": 0.6666666666666666,
+ "subject_vote_auc": 1.0,
+ "model": "labram_b",
+ "variant": "frozen",
+ "measure": "splv",
+ "level": "epoch",
+ "space": "channel",
+ "split": "fixed",
+ "seed": 2,
+ "seconds": 20.6,
+ "n_train": 704,
+ "n_val": 0,
+ "n_edges": 1540,
+ "n_nodes": 129,
+ "epochs_run": 40,
+ "config": {
+  "lr": 0.001,
+  "weight_decay": 0.001,
+  "dropout": 0.4,
+  "hidden": 32,
+  "heads": 2,
+  "epochs": 40,
+  "batch_size": 32
+ },
+ "test_subjects": [
+  "14",
+  "16",
+  "01"
+ ],
+ "trainable_params": 13554
+}

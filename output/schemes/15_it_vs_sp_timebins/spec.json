@@ -1,0 +1,29 @@
+{
+  "id": 15,
+  "name": "it_vs_sp_timebins",
+  "key": "15_it_vs_sp_timebins",
+  "title": "it vs sp (fw), one classifier per 0.5 s bin",
+  "question": "Q1",
+  "rationale": "Time-resolved decoding: when (if ever) does language information appear?",
+  "train": {
+    "itfw": "it",
+    "spfw": "sp"
+  },
+  "tests": {
+    "fw": {
+      "itfw": "it",
+      "spfw": "sp"
+    }
+  },
+  "features": "base",
+  "windows": "all",
+  "transform": null,
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "loso",
+  "time_bins": 0.5,
+  "models": [
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 200
+}

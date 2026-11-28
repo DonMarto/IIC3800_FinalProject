@@ -1,0 +1,31 @@
+{
+  "id": 18,
+  "name": "it_vs_sp_lda",
+  "key": "18_it_vs_sp_lda",
+  "title": "it vs sp (fw), shrinkage LDA",
+  "question": "Q1",
+  "rationale": "Standard EEG linear classifier, robust to correlated features.",
+  "train": {
+    "itfw": "it",
+    "spfw": "sp"
+  },
+  "tests": {
+    "fw": {
+      "itfw": "it",
+      "spfw": "sp"
+    }
+  },
+  "features": "base",
+  "windows": "all",
+  "transform": null,
+  "time_labels": null,
+  "classifier": "lda",
+  "cv": "loso",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

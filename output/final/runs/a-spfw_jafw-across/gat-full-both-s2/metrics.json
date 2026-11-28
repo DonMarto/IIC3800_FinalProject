@@ -1,0 +1,198 @@
+{
+ "time_case": "a",
+ "task": "spfw_jafw",
+ "cv": "across",
+ "restriction": "none",
+ "group": "a-spfw_jafw-across",
+ "model": "gat",
+ "variant": "full",
+ "measure": "both",
+ "seed": 2,
+ "seconds": 36.1,
+ "n_train": 577,
+ "n_val": 129,
+ "n_test": 191,
+ "n_first": 92,
+ "n_second": 99,
+ "bacc": 0.5,
+ "acc": 0.518324607329843,
+ "f1_macro": 0.3413793103448276,
+ "f1_first": 0.0,
+ "f1_second": 0.6827586206896552,
+ "auc": 0.4769433465085639,
+ "logloss": 0.6947527667899234,
+ "brier": 0.2499118223783186,
+ "chance": 0.5,
+ "binom95": 0.5654450261780105,
+ "n_subjects": 3,
+ "subj_above": 0,
+ "subj_below": 0,
+ "subj_bacc_mean": 0.5,
+ "subj_bacc_sd": 0.0,
+ "sign_p": NaN,
+ "mean_itfw": 0.5239302060937369,
+ "frac_itfw": 1.0,
+ "n_itfw": 93,
+ "mean_itbw": 0.523973450901803,
+ "frac_itbw": 1.0,
+ "n_itbw": 89,
+ "mean_spfw": 0.5244675200918446,
+ "frac_spfw": 1.0,
+ "n_spfw": 92,
+ "mean_spbw": 0.5236848081861224,
+ "frac_spbw": 1.0,
+ "n_spbw": 91,
+ "mean_jafw": 0.5240697662035624,
+ "frac_jafw": 1.0,
+ "n_jafw": 99,
+ "mean_jabw": 0.5230452537536621,
+ "frac_jabw": 1.0,
+ "n_jabw": 95,
+ "per_subject": [
+  {
+   "subject": "01",
+   "n": 60,
+   "acc": 0.5333333333333333,
+   "bacc": 0.5,
+   "p_on_first": 0.5239372253417969,
+   "p_on_second": 0.5236327908933163
+  },
+  {
+   "subject": "14",
+   "n": 68,
+   "acc": 0.5147058823529411,
+   "bacc": 0.5,
+   "p_on_first": 0.5257507526513302,
+   "p_on_second": 0.5254886167390006
+  },
+  {
+   "subject": "16",
+   "n": 63,
+   "acc": 0.5079365079365079,
+   "bacc": 0.5,
+   "p_on_first": 0.5235804742382418,
+   "p_on_second": 0.5229548737406731
+  }
+ ],
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.7170057661003537,
+   "val_loss": 0.7068545975315536,
+   "val_bacc": 0.5
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.7086121671729617,
+   "val_loss": 0.6942644793622863,
+   "val_bacc": 0.5
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.6891466809643639,
+   "val_loss": 0.6941658587427585,
+   "val_bacc": 0.5
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.689244634575314,
+   "val_loss": 0.7191381201277359,
+   "val_bacc": 0.5
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.6583859523137411,
+   "val_loss": 0.714238341107404,
+   "val_bacc": 0.5501446480231436
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.6080757396088706,
+   "val_loss": 0.7645056389053079,
+   "val_bacc": 0.49590163934426224
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.5554559644725587,
+   "val_loss": 0.8913339401928486,
+   "val_bacc": 0.5236258437801349
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.488925298055013,
+   "val_loss": 0.9193234103637511,
+   "val_bacc": 0.5154291224686595
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.405042414036062,
+   "val_loss": 1.251742961221054,
+   "val_bacc": 0.4622709739633558
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.32370321369833416,
+   "val_loss": 1.4871845396438552,
+   "val_bacc": 0.4778206364513018
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.267424027952883,
+   "val_loss": 1.6641437904761067,
+   "val_bacc": 0.4509402121504339
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.18759139068424702,
+   "val_loss": 1.7387945475108406,
+   "val_bacc": 0.4817984570877531
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.16042496284676921,
+   "val_loss": 1.6348779066795844,
+   "val_bacc": 0.49421407907425263
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.12578405212197039,
+   "val_loss": 2.0818218018608383,
+   "val_bacc": 0.43647540983606553
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.1415254616489013,
+   "val_loss": 1.9685419789717393,
+   "val_bacc": 0.46419961427193823
+  },
+  {
+   "epoch": 16,
+   "train_loss": 0.12021253702955113,
+   "val_loss": 2.1910429752368716,
+   "val_bacc": 0.4549180327868852
+  },
+  {
+   "epoch": 17,
+   "train_loss": 0.139268155520161,
+   "val_loss": 1.9577715066546733,
+   "val_bacc": 0.46817743490838953
+  }
+ ],
+ "best_epoch": 2,
+ "epochs_run": 17,
+ "val_loss": 0.6942644793622863,
+ "train_seconds": 36.0,
+ "n_params": 166273,
+ "cfg": {
+  "hidden": 64,
+  "heads": 4,
+  "layers": 2,
+  "dropout": 0.3,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "batch": 32,
+  "max_epochs": 60,
+  "patience": 15,
+  "clip": 1.0
+ }
+}

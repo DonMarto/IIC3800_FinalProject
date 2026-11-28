@@ -1,0 +1,2 @@
+fold,n_train,n_test,C,bacc
+fixed,22,6,0.001,1.0

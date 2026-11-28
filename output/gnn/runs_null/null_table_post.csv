@@ -1,0 +1,6 @@
+model,variant,measure,space,window,n_perm,null_bacc_mean,null_bacc_sd,null_auc_mean,null_auc_sd,observed_bacc,observed_auc,p_bacc,p_auc
+braingb,finetuned,both,roi,post,20,0.518,0.1,0.509,0.15,0.783,0.856,0.048,0.048
+braingb,frozen,both,roi,post,20,0.528,0.147,0.523,0.191,0.733,0.878,0.19,0.143
+gatv2,scratch,both,roi,post,20,0.498,0.141,0.513,0.19,0.783,0.8,0.048,0.048
+labram_a,frozen,both,roi,post,20,0.514,0.18,0.525,0.217,0.767,0.844,0.095,0.095
+labram_a,frozen,splv,channel,post,20,0.478,0.181,0.489,0.222,0.8,0.8,0.095,0.19

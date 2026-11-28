@@ -1,0 +1,42 @@
+{
+  "id": 26,
+  "name": "control_early_vs_late",
+  "key": "26_control_early_vs_late",
+  "title": "Control: early (0-1 s) vs late (2-3 s) windows",
+  "question": "C",
+  "rationale": "Is there temporal structure within the stimulus period?",
+  "train": {
+    "itfw": null,
+    "spfw": null,
+    "jafw": null
+  },
+  "tests": {
+    "fw": {
+      "itfw": null,
+      "spfw": null,
+      "jafw": null
+    }
+  },
+  "features": "base",
+  "windows": "all",
+  "transform": null,
+  "time_labels": {
+    "early": [
+      0.25,
+      0.75
+    ],
+    "late": [
+      2.25,
+      2.75
+    ]
+  },
+  "classifier": "lr",
+  "cv": "loso",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

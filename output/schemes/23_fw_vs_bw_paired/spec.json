@@ -1,0 +1,43 @@
+{
+  "id": 23,
+  "name": "fw_vs_bw_paired",
+  "key": "23_fw_vs_bw_paired",
+  "title": "fw vs bw on paired differences",
+  "question": "Q3",
+  "rationale": "Samples are (fw - bw) and (bw - fw) per subject, language and window: subject and language effects cancel; the classifier form of a paired test.",
+  "train": {
+    "itpos": "fw-bw",
+    "sppos": "fw-bw",
+    "japos": "fw-bw",
+    "itneg": "bw-fw",
+    "spneg": "bw-fw",
+    "janeg": "bw-fw"
+  },
+  "tests": {
+    "it": {
+      "itpos": "fw-bw",
+      "itneg": "bw-fw"
+    },
+    "sp": {
+      "sppos": "fw-bw",
+      "spneg": "bw-fw"
+    },
+    "ja": {
+      "japos": "fw-bw",
+      "janeg": "bw-fw"
+    }
+  },
+  "features": "base",
+  "windows": "all",
+  "transform": "paired_diff",
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "loso",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

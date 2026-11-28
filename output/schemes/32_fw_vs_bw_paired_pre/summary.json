@@ -1,0 +1,16 @@
+{
+  "id": 32,
+  "key": "32_fw_vs_bw_paired_pre",
+  "title": "Control for 23: paired fw - bw on pre-stimulus windows",
+  "question": "C",
+  "primary_test": "it",
+  "best_model": "SDTF",
+  "bacc": 0.6046671428571428,
+  "chance": 0.5,
+  "p": 0.027944111776447105,
+  "good": false,
+  "n_good": 0,
+  "other_good": [],
+  "seconds": 2.193919500001357,
+  "headline": "SDTF it bacc=0.605 (chance 0.50), p=0.0279"
+}

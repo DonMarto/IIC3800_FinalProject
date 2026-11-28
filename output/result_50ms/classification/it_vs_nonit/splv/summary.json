@@ -1,0 +1,37 @@
+{
+  "problem": "it_vs_nonit",
+  "model": "SPLV",
+  "n_windows": 3822,
+  "n_features": 40,
+  "n_subjects": 14,
+  "chance": 0.5,
+  "accuracy": 0.49188928571428564,
+  "accuracy_sd": 0.16215980686035922,
+  "accuracy_pooled": 0.49188906331763477,
+  "f1_macro": 0.4808227571850658,
+  "f1_macro_folds": 0.40406071428571433,
+  "best_C": {
+    "10.0": 7,
+    "0.1": 3,
+    "0.01": 2,
+    "1.0": 1,
+    "0.001": 1
+  },
+  "confusion_matrix": [
+    [
+      661,
+      613
+    ],
+    [
+      1329,
+      1219
+    ]
+  ],
+  "labels": [
+    "it",
+    "non-it"
+  ],
+  "auc": 0.49417428571428573,
+  "auc_pooled": 0.5057361762480623,
+  "balanced_accuracy": 0.49862637362637363
+}

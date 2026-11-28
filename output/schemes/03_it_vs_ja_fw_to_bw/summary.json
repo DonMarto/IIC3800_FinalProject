@@ -1,0 +1,16 @@
+{
+  "id": 3,
+  "key": "03_it_vs_ja_fw_to_bw",
+  "title": "it vs ja: train fw, test fw and bw",
+  "question": "Q2",
+  "primary_test": "fw",
+  "best_model": "SPLV",
+  "bacc": 0.5201135714285714,
+  "chance": 0.5,
+  "p": 0.19161676646706588,
+  "good": false,
+  "n_good": 0,
+  "other_good": [],
+  "seconds": 2.415024200003245,
+  "headline": "SPLV fw bacc=0.520 (chance 0.50), p=0.192"
+}

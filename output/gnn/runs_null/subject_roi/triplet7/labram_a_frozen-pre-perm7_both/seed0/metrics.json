@@ -1,0 +1,40 @@
+{
+ "n_test": 6,
+ "accuracy": 0.6666666666666666,
+ "balanced_accuracy": 0.6666666666666666,
+ "auc": 0.5555555555555556,
+ "per_subject_accuracy": {
+  "10": 0.0,
+  "13": 1.0,
+  "19": 1.0
+ },
+ "model": "labram_a",
+ "variant": "frozen",
+ "measure": "both",
+ "level": "subject",
+ "space": "roi",
+ "split": "triplet7",
+ "seed": 0,
+ "tag": "pre-perm7",
+ "seconds": 3.7,
+ "n_train": 22,
+ "n_val": 0,
+ "n_edges": 18,
+ "n_nodes": 5,
+ "epochs_run": 100,
+ "config": {
+  "lr": 0.001,
+  "weight_decay": 0.001,
+  "dropout": 0.3,
+  "epochs": 100,
+  "batch_size": 32,
+  "permute": 7,
+  "window": "pre"
+ },
+ "test_subjects": [
+  "10",
+  "13",
+  "19"
+ ],
+ "trainable_params": 13122
+}

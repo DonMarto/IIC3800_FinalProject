@@ -1,0 +1,35 @@
+{
+  "id": 2,
+  "name": "it_vs_sp_fw_to_bw",
+  "key": "02_it_vs_sp_fw_to_bw",
+  "title": "it vs sp: train fw, test fw and bw",
+  "question": "Q1",
+  "rationale": "If the it/sp difference survives reversal it is acoustic; if it drops it depends on the speech being intact (linguistic).",
+  "train": {
+    "itfw": "it",
+    "spfw": "sp"
+  },
+  "tests": {
+    "fw": {
+      "itfw": "it",
+      "spfw": "sp"
+    },
+    "bw": {
+      "itbw": "it",
+      "spbw": "sp"
+    }
+  },
+  "features": "base",
+  "windows": "all",
+  "transform": null,
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "loso",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

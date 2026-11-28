@@ -1,0 +1,43 @@
+{
+  "id": 22,
+  "name": "fw_vs_bw_best",
+  "key": "22_fw_vs_bw_best",
+  "title": "fw vs bw pooled, best representation",
+  "question": "Q3",
+  "rationale": "Problem (b) of the main analysis with the representation chosen in block C.",
+  "train": {
+    "itfw": "fw",
+    "itbw": "bw",
+    "spfw": "fw",
+    "spbw": "bw",
+    "jafw": "fw",
+    "jabw": "bw"
+  },
+  "tests": {
+    "it": {
+      "itfw": "fw",
+      "itbw": "bw"
+    },
+    "sp": {
+      "spfw": "fw",
+      "spbw": "bw"
+    },
+    "ja": {
+      "jafw": "fw",
+      "jabw": "bw"
+    }
+  },
+  "features": "base",
+  "windows": "post",
+  "transform": "subject_z",
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "loso",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

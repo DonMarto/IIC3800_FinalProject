@@ -1,0 +1,16 @@
+{
+  "id": 11,
+  "key": "11_it_vs_sp_post",
+  "title": "it vs sp (fw), post-stimulus windows only",
+  "question": "Q1",
+  "primary_test": "fw",
+  "best_model": "SPLV",
+  "bacc": 0.54381,
+  "chance": 0.5,
+  "p": 0.04790419161676647,
+  "good": false,
+  "n_good": 0,
+  "other_good": [],
+  "seconds": 1.8480544000049122,
+  "headline": "SPLV fw bacc=0.544 (chance 0.50), p=0.0479"
+}

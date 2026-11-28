@@ -1,0 +1,192 @@
+{
+ "time_case": "c",
+ "task": "spfw_jafw",
+ "cv": "across",
+ "restriction": "none",
+ "group": "c-spfw_jafw-across",
+ "model": "gat",
+ "variant": "static",
+ "measure": "both",
+ "seed": 1,
+ "seconds": 18.6,
+ "n_train": 577,
+ "n_val": 129,
+ "n_test": 191,
+ "n_first": 92,
+ "n_second": 99,
+ "bacc": 0.5,
+ "acc": 0.4816753926701571,
+ "f1_macro": 0.3250883392226148,
+ "f1_first": 0.6501766784452296,
+ "f1_second": 0.0,
+ "auc": 0.40678524374176545,
+ "logloss": 0.6946772436521385,
+ "brier": 0.2512014652934135,
+ "chance": 0.5,
+ "binom95": 0.5654450261780105,
+ "n_subjects": 3,
+ "subj_above": 0,
+ "subj_below": 0,
+ "subj_bacc_mean": 0.5,
+ "subj_bacc_sd": 0.0,
+ "sign_p": NaN,
+ "mean_itfw": 0.48864636594249355,
+ "frac_itfw": 0.0,
+ "n_itfw": 93,
+ "mean_itbw": 0.4889042742466659,
+ "frac_itbw": 0.0,
+ "n_itbw": 89,
+ "mean_spfw": 0.48870422755894455,
+ "frac_spfw": 0.0,
+ "n_spfw": 92,
+ "mean_spbw": 0.48800674113598497,
+ "frac_spbw": 0.0,
+ "n_spbw": 91,
+ "mean_jafw": 0.48748494127784114,
+ "frac_jafw": 0.0,
+ "n_jafw": 99,
+ "mean_jabw": 0.4879580739297365,
+ "frac_jabw": 0.010526315789473684,
+ "n_jabw": 95,
+ "per_subject": [
+  {
+   "subject": "01",
+   "n": 60,
+   "acc": 0.4666666666666667,
+   "bacc": 0.5,
+   "p_on_first": 0.4876138631786619,
+   "p_on_second": 0.48661391343921423
+  },
+  {
+   "subject": "14",
+   "n": 68,
+   "acc": 0.4852941176470588,
+   "bacc": 0.5,
+   "p_on_first": 0.4872646259539055,
+   "p_on_second": 0.486756535087313
+  },
+  {
+   "subject": "16",
+   "n": 63,
+   "acc": 0.49206349206349204,
+   "bacc": 0.5,
+   "p_on_first": 0.49122155193359623,
+   "p_on_second": 0.4891526633873582
+  }
+ ],
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.7087322804662917,
+   "val_loss": 0.693044520030831,
+   "val_bacc": 0.5
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.6964151528146532,
+   "val_loss": 0.6931606784189909,
+   "val_bacc": 0.5
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.6927901042832268,
+   "val_loss": 0.6942397594135775,
+   "val_bacc": 0.5
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.6968843109077878,
+   "val_loss": 0.6956950724053061,
+   "val_bacc": 0.5
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.69293036725786,
+   "val_loss": 0.7002150899548311,
+   "val_bacc": 0.5
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.7054274015956454,
+   "val_loss": 0.6971774710811093,
+   "val_bacc": 0.5
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.6905088126659393,
+   "val_loss": 0.6959202990740566,
+   "val_bacc": 0.46178881388621024
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.6863385571373833,
+   "val_loss": 0.7028689894002567,
+   "val_bacc": 0.5
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.6946527428097196,
+   "val_loss": 0.6974512654407848,
+   "val_bacc": 0.4878254580520733
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.684796628024843,
+   "val_loss": 0.7097888380763271,
+   "val_bacc": 0.48637897782063644
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.6913971205552419,
+   "val_loss": 0.7076821152045389,
+   "val_bacc": 0.46178881388621024
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.686324954032898,
+   "val_loss": 0.7019021302181419,
+   "val_bacc": 0.477579556412729
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.6817735201782651,
+   "val_loss": 0.7095009264255099,
+   "val_bacc": 0.4549180327868852
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.6773984862698449,
+   "val_loss": 0.7158979953391515,
+   "val_bacc": 0.46817743490838953
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.6851263377401564,
+   "val_loss": 0.7139120705986151,
+   "val_bacc": 0.4572082931533268
+  },
+  {
+   "epoch": 16,
+   "train_loss": 0.6766025722026825,
+   "val_loss": 0.7201079389254634,
+   "val_bacc": 0.4212873674059787
+  }
+ ],
+ "best_epoch": 1,
+ "epochs_run": 16,
+ "val_loss": 0.693044520030831,
+ "train_seconds": 18.6,
+ "n_params": 115073,
+ "cfg": {
+  "hidden": 64,
+  "heads": 4,
+  "layers": 2,
+  "dropout": 0.3,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "batch": 32,
+  "max_epochs": 50,
+  "patience": 15,
+  "clip": 1.0
+ }
+}

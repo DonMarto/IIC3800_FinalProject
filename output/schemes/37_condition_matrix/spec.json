@@ -1,0 +1,52 @@
+{
+  "id": 37,
+  "name": "condition_matrix",
+  "key": "37_condition_matrix",
+  "title": "6 x 6 condition matrix (one-vs-rest per condition)",
+  "question": "Q4",
+  "rationale": "One model per condition (that condition vs the other 5), trained on 11 subjects and applied to every condition of 3 held-out subjects; 10 fixed held-out triplets, common to all models. Cell (row c, column d) = share of d's windows that model c calls c (diagonal = hits, off-diagonal = false alarms): a cross-subject confusion matrix showing which conditions look alike.",
+  "train": {
+    "itfw": "itfw",
+    "itbw": "itbw",
+    "spfw": "spfw",
+    "spbw": "spbw",
+    "jafw": "jafw",
+    "jabw": "jabw"
+  },
+  "tests": {
+    "itfw": {
+      "itfw": "itfw"
+    },
+    "itbw": {
+      "itbw": "itbw"
+    },
+    "spfw": {
+      "spfw": "spfw"
+    },
+    "spbw": {
+      "spbw": "spbw"
+    },
+    "jafw": {
+      "jafw": "jafw"
+    },
+    "jabw": {
+      "jabw": "jabw"
+    }
+  },
+  "features": "base",
+  "windows": "all",
+  "transform": null,
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "triplets",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 100,
+  "kind": "matrix",
+  "n_folds": 10,
+  "fold_size": 3
+}

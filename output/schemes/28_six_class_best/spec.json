@@ -1,0 +1,39 @@
+{
+  "id": 28,
+  "name": "six_class_best",
+  "key": "28_six_class_best",
+  "title": "6-class, best representation",
+  "question": "Q4",
+  "rationale": "Problem (a) of the main analysis with the representation chosen in block C.",
+  "train": {
+    "itfw": "itfw",
+    "itbw": "itbw",
+    "spfw": "spfw",
+    "spbw": "spbw",
+    "jafw": "jafw",
+    "jabw": "jabw"
+  },
+  "tests": {
+    "all": {
+      "itfw": "itfw",
+      "itbw": "itbw",
+      "spfw": "spfw",
+      "spbw": "spbw",
+      "jafw": "jafw",
+      "jabw": "jabw"
+    }
+  },
+  "features": "base",
+  "windows": "post",
+  "transform": "subject_z",
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "loso",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

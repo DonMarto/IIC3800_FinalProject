@@ -1,0 +1,16 @@
+{
+  "id": 39,
+  "key": "39_itfw_vs_itbw_within",
+  "title": "itfw vs itbw, within-subject decoding",
+  "question": "Q3",
+  "primary_test": "pair",
+  "best_model": "SDTF+SPLV",
+  "bacc": 0.7677917320774464,
+  "chance": 0.5,
+  "p": 0.001996007984031936,
+  "good": true,
+  "n_good": 3,
+  "other_good": [],
+  "seconds": 237.91295869997703,
+  "headline": "SDTF+SPLV pair bacc=0.768 (chance 0.50), p=0.002"
+}

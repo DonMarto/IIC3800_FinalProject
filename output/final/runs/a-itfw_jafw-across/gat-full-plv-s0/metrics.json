@@ -1,0 +1,192 @@
+{
+ "time_case": "a",
+ "task": "itfw_jafw",
+ "cv": "across",
+ "restriction": "none",
+ "group": "a-itfw_jafw-across",
+ "model": "gat",
+ "variant": "full",
+ "measure": "plv",
+ "seed": 0,
+ "seconds": 34.8,
+ "n_train": 585,
+ "n_val": 137,
+ "n_test": 192,
+ "n_first": 93,
+ "n_second": 99,
+ "bacc": 0.5,
+ "acc": 0.484375,
+ "f1_macro": 0.3263157894736842,
+ "f1_first": 0.6526315789473685,
+ "f1_second": 0.0,
+ "auc": 0.5818399044205494,
+ "logloss": 0.6933279138829583,
+ "brier": 0.2509672877821128,
+ "chance": 0.5,
+ "binom95": 0.5625,
+ "n_subjects": 3,
+ "subj_above": 0,
+ "subj_below": 0,
+ "subj_bacc_mean": 0.5,
+ "subj_bacc_sd": 0.0,
+ "sign_p": NaN,
+ "mean_itfw": 0.47117170499217126,
+ "frac_itfw": 0.0,
+ "n_itfw": 93,
+ "mean_itbw": 0.4729477260889632,
+ "frac_itbw": 0.0,
+ "n_itbw": 89,
+ "mean_spfw": 0.47231856830742047,
+ "frac_spfw": 0.0,
+ "n_spfw": 92,
+ "mean_spbw": 0.4726526052742214,
+ "frac_spbw": 0.0,
+ "n_spbw": 91,
+ "mean_jafw": 0.47264320561380097,
+ "frac_jafw": 0.0,
+ "n_jafw": 99,
+ "mean_jabw": 0.4720737708242316,
+ "frac_jabw": 0.0,
+ "n_jabw": 95,
+ "per_subject": [
+  {
+   "subject": "01",
+   "n": 61,
+   "acc": 0.47540983606557374,
+   "bacc": 0.5,
+   "p_on_first": 0.47115266631389485,
+   "p_on_second": 0.47214933577924967
+  },
+  {
+   "subject": "14",
+   "n": 64,
+   "acc": 0.453125,
+   "bacc": 0.5,
+   "p_on_first": 0.47222407932939203,
+   "p_on_second": 0.47510559133120944
+  },
+  {
+   "subject": "16",
+   "n": 67,
+   "acc": 0.5223880597014925,
+   "bacc": 0.5,
+   "p_on_first": 0.4703155125890459,
+   "p_on_second": 0.47044384106993675
+  }
+ ],
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.7037116069542734,
+   "val_loss": 0.693782190685077,
+   "val_bacc": 0.4999999999999999
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.7001002838737086,
+   "val_loss": 0.6987789577764011,
+   "val_bacc": 0.4999999999999999
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.6876746133754128,
+   "val_loss": 0.6999284305434295,
+   "val_bacc": 0.5226982097186699
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.6770293242052982,
+   "val_loss": 0.7343447038209904,
+   "val_bacc": 0.49445865302642783
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.6356961068354154,
+   "val_loss": 0.7197001132199449,
+   "val_bacc": 0.4737851662404091
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.6101996459459004,
+   "val_loss": 0.8280312915341346,
+   "val_bacc": 0.45161977834612094
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.5587828457355499,
+   "val_loss": 0.8852526313356914,
+   "val_bacc": 0.5115089514066495
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.4891490559828909,
+   "val_loss": 0.9015607582550106,
+   "val_bacc": 0.4652600170502983
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.4586818798592216,
+   "val_loss": 1.0501154111640707,
+   "val_bacc": 0.48902387041773215
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.3942956124481402,
+   "val_loss": 1.0520647885864904,
+   "val_bacc": 0.5031969309462915
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.32261474822696884,
+   "val_loss": 1.3811439198665303,
+   "val_bacc": 0.4965899403239556
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.36266276632484634,
+   "val_loss": 1.6774368542894964,
+   "val_bacc": 0.5046888320545608
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.3843551356541483,
+   "val_loss": 1.0806303943045827,
+   "val_bacc": 0.531010230179028
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.33203546075444473,
+   "val_loss": 1.4313984529420267,
+   "val_bacc": 0.4965899403239556
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.2288154287165717,
+   "val_loss": 1.6605775203776305,
+   "val_bacc": 0.5327152600170503
+  },
+  {
+   "epoch": 16,
+   "train_loss": 0.22710852285749034,
+   "val_loss": 1.8681490133010061,
+   "val_bacc": 0.4449062233589087
+  }
+ ],
+ "best_epoch": 1,
+ "epochs_run": 16,
+ "val_loss": 0.693782190685077,
+ "train_seconds": 34.8,
+ "n_params": 140353,
+ "cfg": {
+  "hidden": 64,
+  "heads": 4,
+  "layers": 2,
+  "dropout": 0.3,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "batch": 32,
+  "max_epochs": 50,
+  "patience": 15,
+  "clip": 1.0
+ }
+}

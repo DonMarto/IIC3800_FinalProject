@@ -1,0 +1,29 @@
+{
+  "id": 35,
+  "name": "it_vs_sp_global_plv_subjz",
+  "key": "35_it_vs_sp_global_plv_subjz",
+  "title": "Scheme 29 with per-subject z-scoring",
+  "question": "Q1",
+  "rationale": "29 failed because between-subject offsets dominate one-value-per-condition data; z-scoring within subject turns it into a paired comparison.",
+  "train": {
+    "itfw": "it",
+    "spfw": "sp"
+  },
+  "tests": {
+    "fw": {
+      "itfw": "it",
+      "spfw": "sp"
+    }
+  },
+  "features": "global_plv",
+  "windows": "all",
+  "transform": "subject_z",
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "loso",
+  "time_bins": null,
+  "models": [
+    "SPLV"
+  ],
+  "n_permutations": 500
+}

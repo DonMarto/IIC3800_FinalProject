@@ -1,0 +1,16 @@
+{
+  "id": 9,
+  "key": "09_dir_train_ja",
+  "title": "fw vs bw: train ja only, test it / sp / ja",
+  "question": "Q3",
+  "primary_test": "it",
+  "best_model": "SDTF+SPLV",
+  "bacc": 0.4976242857142857,
+  "chance": 0.5,
+  "p": 0.5489021956087824,
+  "good": false,
+  "n_good": 0,
+  "other_good": [],
+  "seconds": 3.0657253000099445,
+  "headline": "SDTF+SPLV it bacc=0.498 (chance 0.50), p=0.549"
+}

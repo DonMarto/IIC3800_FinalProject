@@ -1,0 +1,19 @@
+{
+  "id": 23,
+  "key": "23_fw_vs_bw_paired",
+  "title": "fw vs bw on paired differences",
+  "question": "Q3",
+  "primary_test": "it",
+  "best_model": "SDTF+SPLV",
+  "bacc": 0.5554328571428572,
+  "chance": 0.5,
+  "p": 0.0998003992015968,
+  "good": false,
+  "n_good": 2,
+  "other_good": [
+    "SDTF:sp",
+    "SDTF+SPLV:sp"
+  ],
+  "seconds": 3.6323361999966437,
+  "headline": "SDTF+SPLV it bacc=0.555 (chance 0.50), p=0.0998"
+}

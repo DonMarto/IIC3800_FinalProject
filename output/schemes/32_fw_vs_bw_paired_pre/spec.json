@@ -1,0 +1,43 @@
+{
+  "id": 32,
+  "name": "fw_vs_bw_paired_pre",
+  "key": "32_fw_vs_bw_paired_pre",
+  "title": "Control for 23: paired fw - bw on pre-stimulus windows",
+  "question": "C",
+  "rationale": "The sp fw/bw effect (8, 10, 22, 23) could be a recording difference rather than a stimulus effect; before onset only the recording differs.",
+  "train": {
+    "itpos": "fw-bw",
+    "sppos": "fw-bw",
+    "japos": "fw-bw",
+    "itneg": "bw-fw",
+    "spneg": "bw-fw",
+    "janeg": "bw-fw"
+  },
+  "tests": {
+    "it": {
+      "itpos": "fw-bw",
+      "itneg": "bw-fw"
+    },
+    "sp": {
+      "sppos": "fw-bw",
+      "spneg": "bw-fw"
+    },
+    "ja": {
+      "japos": "fw-bw",
+      "janeg": "bw-fw"
+    }
+  },
+  "features": "base",
+  "windows": "pre",
+  "transform": "paired_diff",
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "loso",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

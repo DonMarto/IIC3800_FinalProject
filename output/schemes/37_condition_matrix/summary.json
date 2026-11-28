@@ -1,0 +1,16 @@
+{
+  "id": 37,
+  "key": "37_condition_matrix",
+  "title": "6 x 6 condition matrix (one-vs-rest per condition)",
+  "question": "Q4",
+  "primary_test": "itfw",
+  "best_model": "SPLV",
+  "bacc": 0.5319807999999999,
+  "chance": 0.5,
+  "p": 0.0297029702970297,
+  "good": false,
+  "n_good": 0,
+  "other_good": [],
+  "seconds": 1.9732367000106024,
+  "headline": "SPLV itfw bacc=0.532 (chance 0.50), p=0.0297"
+}

@@ -1,0 +1,16 @@
+{
+  "id": 27,
+  "key": "27_it_vs_sp_bw_to_fw",
+  "title": "it vs sp: train bw only, test bw and fw",
+  "question": "Q1",
+  "primary_test": "bw",
+  "best_model": "SDTF",
+  "bacc": 0.5197971428571428,
+  "chance": 0.5,
+  "p": 0.20758483033932135,
+  "good": false,
+  "n_good": 0,
+  "other_good": [],
+  "seconds": 2.508704599997145,
+  "headline": "SDTF bw bacc=0.520 (chance 0.50), p=0.208"
+}

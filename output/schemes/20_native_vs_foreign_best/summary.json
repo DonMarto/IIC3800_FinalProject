@@ -1,0 +1,16 @@
+{
+  "id": 20,
+  "key": "20_native_vs_foreign_best",
+  "title": "it vs (sp + ja), forward, best representation",
+  "question": "Q1",
+  "primary_test": "fw",
+  "best_model": "SPLV",
+  "bacc": 0.5752385714285715,
+  "chance": 0.5,
+  "p": 0.02594810379241517,
+  "good": false,
+  "n_good": 0,
+  "other_good": [],
+  "seconds": 2.3749538000120083,
+  "headline": "SPLV fw bacc=0.575 (chance 0.50), p=0.0259"
+}

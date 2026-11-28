@@ -1,0 +1,42 @@
+{
+  "id": 24,
+  "name": "control_pre_vs_post",
+  "key": "24_control_pre_vs_post",
+  "title": "Control: pre- vs post-stimulus windows (fw)",
+  "question": "C",
+  "rationale": "Positive control: stimulus-locked change must be decodable, otherwise the features carry no stimulus information.",
+  "train": {
+    "itfw": null,
+    "spfw": null,
+    "jafw": null
+  },
+  "tests": {
+    "fw": {
+      "itfw": null,
+      "spfw": null,
+      "jafw": null
+    }
+  },
+  "features": "base",
+  "windows": "all",
+  "transform": null,
+  "time_labels": {
+    "pre": [
+      -Infinity,
+      -0.25
+    ],
+    "post": [
+      0.25,
+      1.25
+    ]
+  },
+  "classifier": "lr",
+  "cv": "loso",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

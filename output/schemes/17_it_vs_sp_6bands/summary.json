@@ -1,0 +1,16 @@
+{
+  "id": 17,
+  "key": "17_it_vs_sp_6bands",
+  "title": "it vs sp (fw), 6 bands",
+  "question": "Q1",
+  "primary_test": "fw",
+  "best_model": "SDTF",
+  "bacc": 0.5181342857142857,
+  "chance": 0.5,
+  "p": 0.16966067864271456,
+  "good": false,
+  "n_good": 0,
+  "other_good": [],
+  "seconds": 3.37089659999765,
+  "headline": "SDTF fw bacc=0.518 (chance 0.50), p=0.17"
+}

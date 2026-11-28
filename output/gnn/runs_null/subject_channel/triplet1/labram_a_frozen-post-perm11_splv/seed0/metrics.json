@@ -1,0 +1,40 @@
+{
+ "n_test": 6,
+ "accuracy": 0.3333333333333333,
+ "balanced_accuracy": 0.3333333333333333,
+ "auc": 0.5555555555555556,
+ "per_subject_accuracy": {
+  "06": 1.0,
+  "08": 0.0,
+  "11": 0.0
+ },
+ "model": "labram_a",
+ "variant": "frozen",
+ "measure": "splv",
+ "level": "subject",
+ "space": "channel",
+ "split": "triplet1",
+ "seed": 0,
+ "tag": "post-perm11",
+ "seconds": 3.7,
+ "n_train": 22,
+ "n_val": 0,
+ "n_edges": 1558,
+ "n_nodes": 129,
+ "epochs_run": 100,
+ "config": {
+  "lr": 0.001,
+  "weight_decay": 0.001,
+  "dropout": 0.3,
+  "epochs": 100,
+  "batch_size": 32,
+  "permute": 11,
+  "window": "post"
+ },
+ "test_subjects": [
+  "06",
+  "08",
+  "11"
+ ],
+ "trainable_params": 105234
+}

@@ -1,0 +1,16 @@
+{
+  "id": 19,
+  "key": "19_it_vs_sp_hgb",
+  "title": "it vs sp (fw), gradient boosting",
+  "question": "Q1",
+  "primary_test": "fw",
+  "best_model": "SPLV",
+  "bacc": 0.4949314285714285,
+  "chance": 0.5,
+  "p": 0.6534653465346535,
+  "good": false,
+  "n_good": 0,
+  "other_good": [],
+  "seconds": 1.9591613999946276,
+  "headline": "SPLV fw bacc=0.495 (chance 0.50), p=0.653"
+}

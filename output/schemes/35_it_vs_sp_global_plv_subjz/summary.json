@@ -1,0 +1,16 @@
+{
+  "id": 35,
+  "key": "35_it_vs_sp_global_plv_subjz",
+  "title": "Scheme 29 with per-subject z-scoring",
+  "question": "Q1",
+  "primary_test": "fw",
+  "best_model": "SPLV",
+  "bacc": 0.5714285714285714,
+  "chance": 0.5,
+  "p": 0.3912175648702595,
+  "good": false,
+  "n_good": 0,
+  "other_good": [],
+  "seconds": 0.09476989999529906,
+  "headline": "SPLV fw bacc=0.571 (chance 0.50), p=0.391"
+}

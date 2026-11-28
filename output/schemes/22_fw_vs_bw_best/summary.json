@@ -1,0 +1,18 @@
+{
+  "id": 22,
+  "key": "22_fw_vs_bw_best",
+  "title": "fw vs bw pooled, best representation",
+  "question": "Q3",
+  "primary_test": "it",
+  "best_model": "SPLV",
+  "bacc": 0.5047621428571428,
+  "chance": 0.5,
+  "p": 0.47105788423153694,
+  "good": false,
+  "n_good": 1,
+  "other_good": [
+    "SDTF+SPLV:sp"
+  ],
+  "seconds": 2.641860700008692,
+  "headline": "SPLV it bacc=0.505 (chance 0.50), p=0.471"
+}

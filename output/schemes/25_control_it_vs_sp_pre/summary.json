@@ -1,0 +1,16 @@
+{
+  "id": 25,
+  "key": "25_control_it_vs_sp_pre",
+  "title": "Control: it vs sp on pre-stimulus windows",
+  "question": "C",
+  "primary_test": "fw",
+  "best_model": "SDTF",
+  "bacc": 0.5060114285714287,
+  "chance": 0.5,
+  "p": 0.4431137724550898,
+  "good": false,
+  "n_good": 0,
+  "other_good": [],
+  "seconds": 1.4046432999894023,
+  "headline": "SDTF fw bacc=0.506 (chance 0.50), p=0.443"
+}

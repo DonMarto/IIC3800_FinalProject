@@ -1,0 +1,38 @@
+{
+  "id": 21,
+  "name": "native_vs_foreign_fw_to_bw",
+  "key": "21_native_vs_foreign_fw_to_bw",
+  "title": "it vs (sp + ja): train fw, test fw and bw",
+  "question": "Q1",
+  "rationale": "Does a native/foreign signal survive time reversal?",
+  "train": {
+    "itfw": "native",
+    "spfw": "foreign",
+    "jafw": "foreign"
+  },
+  "tests": {
+    "fw": {
+      "itfw": "native",
+      "spfw": "foreign",
+      "jafw": "foreign"
+    },
+    "bw": {
+      "itbw": "native",
+      "spbw": "foreign",
+      "jabw": "foreign"
+    }
+  },
+  "features": "base",
+  "windows": "all",
+  "transform": null,
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "loso",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

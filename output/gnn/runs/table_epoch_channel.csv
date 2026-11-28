@@ -1,0 +1,8 @@
+split,row,splv
+fixed,braingb-finetuned,0.50 +/- 0.04 (n=3)
+fixed,braingb-frozen,0.53 +/- 0.02 (n=3)
+fixed,gatv2-scratch,0.48 +/- 0.01 (n=3)
+fixed,labram_a-finetuned,0.47 +/- 0.04 (n=3)
+fixed,labram_a-frozen,0.49 +/- 0.02 (n=3)
+fixed,labram_b-finetuned,0.52 +/- 0.04 (n=3)
+fixed,labram_b-frozen,0.52 +/- 0.01 (n=3)

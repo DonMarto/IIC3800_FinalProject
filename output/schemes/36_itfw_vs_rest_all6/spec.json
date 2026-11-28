@@ -1,0 +1,39 @@
+{
+  "id": 36,
+  "name": "itfw_vs_rest_all6",
+  "key": "36_itfw_vs_rest_all6",
+  "title": "itfw vs the other 5 conditions (all 6 conditions)",
+  "question": "Q4",
+  "rationale": "Native forward speech against everything else (sp/ja fw, all bw). The condition scores show how 'native-forward-like' each other condition looks. (itfw vs non-itfw on forward conditions only is scheme 21.)",
+  "train": {
+    "itfw": "itfw",
+    "itbw": "other",
+    "spfw": "other",
+    "spbw": "other",
+    "jafw": "other",
+    "jabw": "other"
+  },
+  "tests": {
+    "all": {
+      "itfw": "itfw",
+      "itbw": "other",
+      "spfw": "other",
+      "spbw": "other",
+      "jafw": "other",
+      "jabw": "other"
+    }
+  },
+  "features": "base",
+  "windows": "all",
+  "transform": null,
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "loso",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

@@ -1,0 +1,16 @@
+{
+  "id": 13,
+  "key": "13_it_vs_sp_subjz",
+  "title": "it vs sp (fw), per-subject z-scoring",
+  "question": "Q1",
+  "primary_test": "fw",
+  "best_model": "SPLV",
+  "bacc": 0.5565407142857143,
+  "chance": 0.5,
+  "p": 0.043912175648702596,
+  "good": false,
+  "n_good": 0,
+  "other_good": [],
+  "seconds": 1.980972399993334,
+  "headline": "SPLV fw bacc=0.557 (chance 0.50), p=0.0439"
+}

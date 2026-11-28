@@ -1,0 +1,43 @@
+{
+  "id": 33,
+  "name": "fw_vs_bw_paired_post",
+  "key": "33_fw_vs_bw_paired_post",
+  "title": "Scheme 23 on post-stimulus windows only",
+  "question": "Q3",
+  "rationale": "Replication of 23 restricted to the stimulus period: a stimulus-driven effect should hold or strengthen.",
+  "train": {
+    "itpos": "fw-bw",
+    "sppos": "fw-bw",
+    "japos": "fw-bw",
+    "itneg": "bw-fw",
+    "spneg": "bw-fw",
+    "janeg": "bw-fw"
+  },
+  "tests": {
+    "it": {
+      "itpos": "fw-bw",
+      "itneg": "bw-fw"
+    },
+    "sp": {
+      "sppos": "fw-bw",
+      "spneg": "bw-fw"
+    },
+    "ja": {
+      "japos": "fw-bw",
+      "janeg": "bw-fw"
+    }
+  },
+  "features": "base",
+  "windows": "post",
+  "transform": "paired_diff",
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "loso",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

@@ -1,0 +1,16 @@
+{
+  "id": 47,
+  "key": "47_spfw_vs_jafw_within_pre2post",
+  "title": "Control for 46: spfw vs jafw, within-subject, train pre, test post",
+  "question": "C",
+  "primary_test": "pair",
+  "best_model": "SDTF+SPLV",
+  "bacc": 0.6823809523809524,
+  "chance": 0.5,
+  "p": 0.001996007984031936,
+  "good": true,
+  "n_good": 3,
+  "other_good": [],
+  "seconds": 96.77484329999425,
+  "headline": "SDTF+SPLV pair bacc=0.682 (chance 0.50), p=0.002"
+}

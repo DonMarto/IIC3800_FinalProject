@@ -1,0 +1,31 @@
+{
+  "id": 30,
+  "name": "it_vs_sp_within",
+  "key": "30_it_vs_sp_within",
+  "title": "it vs sp (fw), within-subject decoding",
+  "question": "Q1",
+  "rationale": "Upper bound: trained and tested on the same subject (held-out time blocks). If this works but LOSO does not, the signal exists but differs between subjects.",
+  "train": {
+    "itfw": "it",
+    "spfw": "sp"
+  },
+  "tests": {
+    "fw": {
+      "itfw": "it",
+      "spfw": "sp"
+    }
+  },
+  "features": "base",
+  "windows": "all",
+  "transform": null,
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "within",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

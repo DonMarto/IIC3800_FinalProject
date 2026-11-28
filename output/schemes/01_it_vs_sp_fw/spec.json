@@ -1,0 +1,31 @@
+{
+  "id": 1,
+  "name": "it_vs_sp_fw",
+  "key": "01_it_vs_sp_fw",
+  "title": "it vs sp (forward)",
+  "question": "Q1",
+  "rationale": "Native vs the most similar unknown language, intact speech only.",
+  "train": {
+    "itfw": "it",
+    "spfw": "sp"
+  },
+  "tests": {
+    "fw": {
+      "itfw": "it",
+      "spfw": "sp"
+    }
+  },
+  "features": "base",
+  "windows": "all",
+  "transform": null,
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "loso",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

@@ -1,0 +1,31 @@
+{
+  "id": 31,
+  "name": "it_vs_sp_within_pre2post",
+  "key": "31_it_vs_sp_within_pre2post",
+  "title": "Control for 30: within-subject, train pre, test post",
+  "question": "C",
+  "rationale": "Scheme 30 decodes it vs sp within subject, but it and sp are separate recordings. Trained only on pre-stimulus windows (no language information, only recording identity) and tested post-stimulus: high accuracy means 30 reflects the recording.",
+  "train": {
+    "itfw": "it",
+    "spfw": "sp"
+  },
+  "tests": {
+    "fw": {
+      "itfw": "it",
+      "spfw": "sp"
+    }
+  },
+  "features": "base",
+  "windows": "all",
+  "transform": null,
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "pre2post",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

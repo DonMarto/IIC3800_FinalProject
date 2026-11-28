@@ -1,0 +1,16 @@
+{
+  "id": 15,
+  "key": "15_it_vs_sp_timebins",
+  "title": "it vs sp (fw), one classifier per 0.5 s bin",
+  "question": "Q1",
+  "primary_test": "fw",
+  "best_model": "SDTF+SPLV",
+  "bacc": 0.5985714285714286,
+  "chance": 0.5,
+  "p": 0.009950248756218905,
+  "good": false,
+  "n_good": 0,
+  "other_good": [],
+  "seconds": 1.6387089999916498,
+  "headline": "SDTF+SPLV fw bacc=0.599 (chance 0.50), p=0.00995"
+}

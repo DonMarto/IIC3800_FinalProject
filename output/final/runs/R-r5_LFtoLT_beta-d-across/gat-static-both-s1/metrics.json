@@ -1,0 +1,198 @@
+{
+ "time_case": "d",
+ "task": "itfw_spfw",
+ "cv": "across",
+ "restriction": "r5_LFtoLT_beta",
+ "group": "R-r5_LFtoLT_beta-d-across",
+ "variant": "static",
+ "model": "gat",
+ "measure": "both",
+ "seed": 1,
+ "seconds": 10.0,
+ "n_train": 574,
+ "n_val": 130,
+ "n_test": 185,
+ "n_first": 93,
+ "n_second": 92,
+ "bacc": 0.5,
+ "acc": 0.5027027027027027,
+ "f1_macro": 0.3345323741007194,
+ "f1_first": 0.6690647482014388,
+ "f1_second": 0.0,
+ "auc": 0.5078892005610098,
+ "logloss": 0.6939203441609754,
+ "brier": 0.2502807066164436,
+ "chance": 0.5,
+ "binom95": 0.5675675675675675,
+ "n_subjects": 3,
+ "subj_above": 0,
+ "subj_below": 0,
+ "subj_bacc_mean": 0.5,
+ "subj_bacc_sd": 0.0,
+ "sign_p": NaN,
+ "mean_itfw": 0.4805715827531712,
+ "frac_itfw": 0.0,
+ "n_itfw": 93,
+ "mean_itbw": 0.4810688090458345,
+ "frac_itbw": 0.011235955056179775,
+ "n_itbw": 89,
+ "mean_spfw": 0.48066616090743436,
+ "frac_spfw": 0.0,
+ "n_spfw": 92,
+ "mean_spbw": 0.4816119814967061,
+ "frac_spbw": 0.0,
+ "n_spbw": 91,
+ "mean_jafw": 0.4788544045554267,
+ "frac_jafw": 0.0,
+ "n_jafw": 99,
+ "mean_jabw": 0.48007262694208247,
+ "frac_jabw": 0.010526315789473684,
+ "n_jabw": 95,
+ "per_subject": [
+  {
+   "subject": "01",
+   "n": 57,
+   "acc": 0.5087719298245614,
+   "bacc": 0.5,
+   "p_on_first": 0.4790781972737148,
+   "p_on_second": 0.47890720835753847
+  },
+  {
+   "subject": "14",
+   "n": 62,
+   "acc": 0.46774193548387094,
+   "bacc": 0.5,
+   "p_on_first": 0.47870567338220005,
+   "p_on_second": 0.4791049866965323
+  },
+  {
+   "subject": "16",
+   "n": 66,
+   "acc": 0.5303030303030303,
+   "bacc": 0.5,
+   "p_on_first": 0.48335499848638264,
+   "p_on_second": 0.4839167873705587
+  }
+ ],
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.7021894686751895,
+   "val_loss": 0.699687004209726,
+   "val_bacc": 0.5
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.7080632911788093,
+   "val_loss": 0.6970667187987442,
+   "val_bacc": 0.5
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.6949839923116896,
+   "val_loss": 0.6970556972074408,
+   "val_bacc": 0.44321691613209785
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.693332744969262,
+   "val_loss": 0.701365441827373,
+   "val_bacc": 0.5
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.6983273029327393,
+   "val_loss": 0.7003301384755455,
+   "val_bacc": 0.5
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.6972063316239251,
+   "val_loss": 0.6972337496495921,
+   "val_bacc": 0.48645759087669277
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.6885264449649386,
+   "val_loss": 0.7031078417996779,
+   "val_bacc": 0.40401520551199804
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.6923281219270494,
+   "val_loss": 0.7038556277737762,
+   "val_bacc": 0.42539795675932524
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.6918091277281443,
+   "val_loss": 0.7067074249605863,
+   "val_bacc": 0.4257543359467807
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.6954998009734683,
+   "val_loss": 0.7061575957405565,
+   "val_bacc": 0.3958184842005227
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.6935210393534766,
+   "val_loss": 0.6999365029934892,
+   "val_bacc": 0.3854834877643145
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.6908472577730814,
+   "val_loss": 0.713666910710542,
+   "val_bacc": 0.415775718698028
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.6907626390457153,
+   "val_loss": 0.7076646414200182,
+   "val_bacc": 0.43894036588263247
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.6896790630287595,
+   "val_loss": 0.7038641503599823,
+   "val_bacc": 0.4400095034449988
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.6887228157785203,
+   "val_loss": 0.7088749556069591,
+   "val_bacc": 0.4485626039439297
+  },
+  {
+   "epoch": 16,
+   "train_loss": 0.6876932779947916,
+   "val_loss": 0.7164955157534361,
+   "val_bacc": 0.41280589213589924
+  },
+  {
+   "epoch": 17,
+   "train_loss": 0.696355531613032,
+   "val_loss": 0.7136770787403912,
+   "val_bacc": 0.4704205274411974
+  }
+ ],
+ "best_epoch": 2,
+ "epochs_run": 17,
+ "val_loss": 0.6970667187987442,
+ "train_seconds": 10.0,
+ "n_params": 112641,
+ "cfg": {
+  "hidden": 64,
+  "heads": 4,
+  "layers": 2,
+  "dropout": 0.3,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "batch": 32,
+  "max_epochs": 60,
+  "patience": 15,
+  "clip": 1.0
+ }
+}

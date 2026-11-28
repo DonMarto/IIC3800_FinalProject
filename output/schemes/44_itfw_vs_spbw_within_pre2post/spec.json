@@ -1,0 +1,31 @@
+{
+  "id": 44,
+  "name": "itfw_vs_spbw_within_pre2post",
+  "key": "44_itfw_vs_spbw_within_pre2post",
+  "title": "Control for 40: itfw vs spbw, within-subject, train pre, test post",
+  "question": "C",
+  "rationale": "As scheme 31: trained only on pre-stimulus windows (recording identity, no stimulus) and tested post-stimulus. Accuracy close to scheme 40 means its within-subject score reflects the recording rather than the stimulus.",
+  "train": {
+    "itfw": "itfw",
+    "spbw": "spbw"
+  },
+  "tests": {
+    "pair": {
+      "itfw": "itfw",
+      "spbw": "spbw"
+    }
+  },
+  "features": "base",
+  "windows": "all",
+  "transform": null,
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "pre2post",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

@@ -1,0 +1,31 @@
+{
+  "id": 40,
+  "name": "itfw_vs_spbw_within",
+  "key": "40_itfw_vs_spbw_within",
+  "title": "itfw vs spbw, within-subject decoding",
+  "question": "Q4",
+  "rationale": "Scheme 30 (itfw vs spfw) for itfw vs spbw: native speech vs reversed similar language. Each subject separately, 5 contiguous time blocks, 0.5 s gap. Every condition is a separate recording, so read it against its control (scheme 44) and against scheme 30.",
+  "train": {
+    "itfw": "itfw",
+    "spbw": "spbw"
+  },
+  "tests": {
+    "pair": {
+      "itfw": "itfw",
+      "spbw": "spbw"
+    }
+  },
+  "features": "base",
+  "windows": "all",
+  "transform": null,
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "within",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

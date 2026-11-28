@@ -1,0 +1,16 @@
+{
+  "id": 31,
+  "key": "31_it_vs_sp_within_pre2post",
+  "title": "Control for 30: within-subject, train pre, test post",
+  "question": "C",
+  "primary_test": "fw",
+  "best_model": "SDTF+SPLV",
+  "bacc": 0.6838099999999999,
+  "chance": 0.5,
+  "p": 0.001996007984031936,
+  "good": true,
+  "n_good": 3,
+  "other_good": [],
+  "seconds": 1.7303322999941884,
+  "headline": "SDTF+SPLV fw bacc=0.684 (chance 0.50), p=0.002"
+}

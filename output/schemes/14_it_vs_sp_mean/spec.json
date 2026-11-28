@@ -1,0 +1,31 @@
+{
+  "id": 14,
+  "name": "it_vs_sp_mean",
+  "key": "14_it_vs_sp_mean",
+  "title": "it vs sp (fw), one sample per condition",
+  "question": "Q1",
+  "rationale": "Mean over post-stimulus windows: is the information in the average level rather than the time course? (28 samples.)",
+  "train": {
+    "itfw": "it",
+    "spfw": "sp"
+  },
+  "tests": {
+    "fw": {
+      "itfw": "it",
+      "spfw": "sp"
+    }
+  },
+  "features": "base",
+  "windows": "post",
+  "transform": "mean",
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "loso",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

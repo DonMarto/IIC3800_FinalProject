@@ -1,0 +1,38 @@
+{
+  "id": 5,
+  "name": "lang3_fw_to_bw",
+  "key": "05_lang3_fw_to_bw",
+  "title": "it / sp / ja (3-class): train fw, test fw and bw",
+  "question": "Q4",
+  "rationale": "Full language identity from intact speech, and its survival on reversed speech.",
+  "train": {
+    "itfw": "it",
+    "spfw": "sp",
+    "jafw": "ja"
+  },
+  "tests": {
+    "fw": {
+      "itfw": "it",
+      "spfw": "sp",
+      "jafw": "ja"
+    },
+    "bw": {
+      "itbw": "it",
+      "spbw": "sp",
+      "jabw": "ja"
+    }
+  },
+  "features": "base",
+  "windows": "all",
+  "transform": null,
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "loso",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

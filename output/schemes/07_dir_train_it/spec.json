@@ -1,0 +1,39 @@
+{
+  "id": 7,
+  "name": "dir_train_it",
+  "key": "07_dir_train_it",
+  "title": "fw vs bw: train it only, test it / sp / ja",
+  "question": "Q3",
+  "rationale": "Trained only on the native language; does the 'intact speech' signature transfer? Condition scores give a graded intactness: expected itfw > spfw > jafw > bw.",
+  "train": {
+    "itfw": "fw",
+    "itbw": "bw"
+  },
+  "tests": {
+    "it": {
+      "itfw": "fw",
+      "itbw": "bw"
+    },
+    "sp": {
+      "spfw": "fw",
+      "spbw": "bw"
+    },
+    "ja": {
+      "jafw": "fw",
+      "jabw": "bw"
+    }
+  },
+  "features": "base",
+  "windows": "all",
+  "transform": null,
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "loso",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

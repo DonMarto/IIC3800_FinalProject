@@ -1,0 +1,16 @@
+{
+  "id": 6,
+  "key": "06_it_vs_sp_diff",
+  "title": "it vs sp on (fw - bw) differences",
+  "question": "Q1",
+  "primary_test": "diff",
+  "best_model": "SDTF+SPLV",
+  "bacc": 0.573805,
+  "chance": 0.5,
+  "p": 0.011976047904191617,
+  "good": false,
+  "n_good": 0,
+  "other_good": [],
+  "seconds": 2.2443923000100767,
+  "headline": "SDTF+SPLV diff bacc=0.574 (chance 0.50), p=0.012"
+}

@@ -1,0 +1,33 @@
+{
+  "problem": "it_vs_nonit",
+  "model": "SDTF",
+  "n_windows": 3822,
+  "n_features": 100,
+  "n_subjects": 14,
+  "chance": 0.5,
+  "accuracy": 0.49136571428571424,
+  "accuracy_sd": 0.08381092922252358,
+  "accuracy_pooled": 0.4913657770800628,
+  "f1_macro": 0.4684241132446101,
+  "f1_macro_folds": 0.46077142857142867,
+  "best_C": {
+    "10": 14
+  },
+  "confusion_matrix": [
+    [
+      542,
+      732
+    ],
+    [
+      1212,
+      1336
+    ]
+  ],
+  "labels": [
+    "it",
+    "non-it"
+  ],
+  "auc": 0.4636778571428572,
+  "auc_pooled": 0.4602484726531598,
+  "balanced_accuracy": 0.4748822605965463
+}

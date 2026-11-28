@@ -1,0 +1,19 @@
+{
+ "max_epochs": 75,
+ "history": [
+  {
+   "time": "2026-11-27 00:15:21",
+   "old": 50,
+   "new": 60,
+   "trigger": "f-spfw_jafw-across/gat-static-dtf-s0",
+   "best_epoch": 50
+  },
+  {
+   "time": "2026-11-27 03:15:06",
+   "old": 60,
+   "new": 75,
+   "trigger": "a-itfw_itbw-across/gat-avg-dtf-s2",
+   "best_epoch": 55
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": 25,
+  "name": "control_it_vs_sp_pre",
+  "key": "25_control_it_vs_sp_pre",
+  "title": "Control: it vs sp on pre-stimulus windows",
+  "question": "C",
+  "rationale": "Negative control: before onset the conditions cannot differ; above-chance accuracy here means a recording-order / session confound.",
+  "train": {
+    "itfw": "it",
+    "spfw": "sp"
+  },
+  "tests": {
+    "fw": {
+      "itfw": "it",
+      "spfw": "sp"
+    }
+  },
+  "features": "base",
+  "windows": "pre",
+  "transform": null,
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "loso",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

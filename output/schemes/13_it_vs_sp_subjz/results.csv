@@ -1,0 +1,4 @@
+model,bin,test,bacc,bacc_sd,chance,n_subjects,p,null_mean,null_95,good
+SDTF,,fw,0.4594,0.0968,0.5,14,0.976,0.4988,0.5341,False
+SPLV,,fw,0.5565,0.1215,0.5,14,0.04391,0.4994,0.554,False
+SDTF+SPLV,,fw,0.5289,0.09582,0.5,14,0.1158,0.4978,0.5389,False

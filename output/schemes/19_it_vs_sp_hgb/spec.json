@@ -1,0 +1,31 @@
+{
+  "id": 19,
+  "name": "it_vs_sp_hgb",
+  "key": "19_it_vs_sp_hgb",
+  "title": "it vs sp (fw), gradient boosting",
+  "question": "Q1",
+  "rationale": "Non-linear classifier: is the failure/success due to linearity? (100 permutations: each fit is ~20x slower.)",
+  "train": {
+    "itfw": "it",
+    "spfw": "sp"
+  },
+  "tests": {
+    "fw": {
+      "itfw": "it",
+      "spfw": "sp"
+    }
+  },
+  "features": "base",
+  "windows": "all",
+  "transform": null,
+  "time_labels": null,
+  "classifier": "hgb",
+  "cv": "loso",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 100
+}

@@ -1,0 +1,43 @@
+{
+ "n_test": 6,
+ "accuracy": 0.3333333333333333,
+ "balanced_accuracy": 0.3333333333333333,
+ "auc": 0.5555555555555556,
+ "per_subject_accuracy": {
+  "10": 1.0,
+  "14": 0.0,
+  "18": 0.0
+ },
+ "model": "braingb",
+ "variant": "frozen",
+ "measure": "sdtf",
+ "level": "subject",
+ "space": "roi",
+ "split": "triplet3",
+ "seed": 0,
+ "tag": "",
+ "seconds": 3.5,
+ "n_train": 22,
+ "n_val": 0,
+ "n_edges": 15,
+ "n_nodes": 5,
+ "epochs_run": 100,
+ "config": {
+  "batch_size": 16,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "hidden_dim": 360,
+  "n_GNN_layers": 2,
+  "pooling": "concat",
+  "gcn_mp_type": "weighted_sum",
+  "edge_emb_dim": 256,
+  "bucket_sz": 0.05,
+  "epochs": 100
+ },
+ "test_subjects": [
+  "10",
+  "14",
+  "18"
+ ],
+ "trainable_params": 18786
+}

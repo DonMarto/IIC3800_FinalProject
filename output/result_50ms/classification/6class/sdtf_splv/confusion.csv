@@ -1,0 +1,7 @@
+,pred_itfw,pred_itbw,pred_spfw,pred_spbw,pred_jafw,pred_jabw
+true_itfw,191,209,364,168,208,134
+true_itbw,233,207,329,230,177,98
+true_spfw,270,203,365,178,124,134
+true_spbw,217,248,276,198,160,175
+true_jafw,251,239,271,188,193,132
+true_jabw,221,187,346,259,158,103

@@ -1,0 +1,41 @@
+{
+ "n_test": 185,
+ "accuracy": 0.5567567567567567,
+ "balanced_accuracy": 0.5563931743805517,
+ "auc": 0.5634642356241234,
+ "per_subject_accuracy": {
+  "01": 0.5789473684210527,
+  "14": 0.532258064516129,
+  "16": 0.5606060606060606
+ },
+ "subject_vote_accuracy": 0.6666666666666666,
+ "subject_vote_auc": 1.0,
+ "model": "gatv2",
+ "variant": "scratch",
+ "measure": "both",
+ "level": "epoch",
+ "space": "roi",
+ "split": "fixed",
+ "seed": 2,
+ "seconds": 14.6,
+ "n_train": 704,
+ "n_val": 0,
+ "n_edges": 18,
+ "n_nodes": 5,
+ "epochs_run": 60,
+ "config": {
+  "epochs": 60,
+  "batch_size": 32,
+  "lr": 0.001,
+  "weight_decay": 0.001,
+  "hidden": 32,
+  "heads": 2,
+  "dropout": 0.4
+ },
+ "test_subjects": [
+  "14",
+  "16",
+  "01"
+ ],
+ "trainable_params": 6178
+}

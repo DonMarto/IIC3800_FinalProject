@@ -1,0 +1,10 @@
+problem,model,language,accuracy,f1_macro,p_permutation
+per_language (c),SDTF,it,0.5158,0.5156,0.2258
+per_language (c),SDTF,sp,0.5643,0.5641,0.001998
+per_language (c),SDTF,ja,0.4773,0.4772,0.8721
+per_language (c),SPLV,it,0.5226,0.5225,0.1758
+per_language (c),SPLV,sp,0.5205,0.5185,0.1768
+per_language (c),SPLV,ja,0.4886,0.4874,0.7093
+per_language (c),SDTF+SPLV,it,0.5314,0.5305,0.05195
+per_language (c),SDTF+SPLV,sp,0.5344,0.5341,0.04396
+per_language (c),SDTF+SPLV,ja,0.4836,0.4835,0.8152

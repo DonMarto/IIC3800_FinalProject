@@ -1,0 +1,39 @@
+{
+  "id": 9,
+  "name": "dir_train_ja",
+  "key": "09_dir_train_ja",
+  "title": "fw vs bw: train ja only, test it / sp / ja",
+  "question": "Q3",
+  "rationale": "As 7, trained on the unrecognisable language.",
+  "train": {
+    "jafw": "fw",
+    "jabw": "bw"
+  },
+  "tests": {
+    "it": {
+      "itfw": "fw",
+      "itbw": "bw"
+    },
+    "sp": {
+      "spfw": "fw",
+      "spbw": "bw"
+    },
+    "ja": {
+      "jafw": "fw",
+      "jabw": "bw"
+    }
+  },
+  "features": "base",
+  "windows": "all",
+  "transform": null,
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "loso",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

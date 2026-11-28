@@ -1,0 +1,15 @@
+fold,subject,test,C,n,bacc
+01|pre2post,01,pair,0.1,600,0.40667
+03|pre2post,03,pair,0.001,600,0.33833
+04|pre2post,04,pair,1,600,0.69833
+05|pre2post,05,pair,1,600,0.63167
+06|pre2post,06,pair,0.001,600,0.52167
+08|pre2post,08,pair,1,600,0.40167
+10|pre2post,10,pair,0.001,600,0.63
+11|pre2post,11,pair,10,600,0.76833
+13|pre2post,13,pair,0.001,600,0.64333
+14|pre2post,14,pair,0.001,600,0.495
+15|pre2post,15,pair,0.001,600,0.55833
+16|pre2post,16,pair,0.001,600,0.525
+18|pre2post,18,pair,1,600,0.47
+19|pre2post,19,pair,0.001,600,0.575

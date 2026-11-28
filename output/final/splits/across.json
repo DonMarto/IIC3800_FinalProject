@@ -1,0 +1,23 @@
+{
+ "train": [
+  "04",
+  "05",
+  "06",
+  "08",
+  "10",
+  "11",
+  "13",
+  "18",
+  "19"
+ ],
+ "val": [
+  "03",
+  "15"
+ ],
+ "test": [
+  "14",
+  "16",
+  "01"
+ ],
+ "source": "D:/Universidad/2026_2/neuroia/output/gnn/subject_split.json"
+}

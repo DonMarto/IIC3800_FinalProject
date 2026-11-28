@@ -1,0 +1,16 @@
+{
+  "id": 12,
+  "key": "12_it_vs_sp_baseline",
+  "title": "it vs sp (fw), baseline-corrected",
+  "question": "Q1",
+  "primary_test": "fw",
+  "best_model": "SDTF+SPLV",
+  "bacc": 0.47333235714285715,
+  "chance": 0.5,
+  "p": 0.7684630738522954,
+  "good": false,
+  "n_good": 0,
+  "other_good": [],
+  "seconds": 1.939452100006747,
+  "headline": "SDTF+SPLV fw bacc=0.473 (chance 0.50), p=0.768"
+}

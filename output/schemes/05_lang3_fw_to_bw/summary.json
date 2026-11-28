@@ -1,0 +1,16 @@
+{
+  "id": 5,
+  "key": "05_lang3_fw_to_bw",
+  "title": "it / sp / ja (3-class): train fw, test fw and bw",
+  "question": "Q4",
+  "primary_test": "fw",
+  "best_model": "SPLV",
+  "bacc": 0.3367121428571429,
+  "chance": 0.3333333333333333,
+  "p": 0.3812375249500998,
+  "good": false,
+  "n_good": 0,
+  "other_good": [],
+  "seconds": 3.099747899992508,
+  "headline": "SPLV fw bacc=0.337 (chance 0.33), p=0.381"
+}

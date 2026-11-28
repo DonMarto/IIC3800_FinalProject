@@ -1,0 +1,31 @@
+{
+  "id": 6,
+  "name": "it_vs_sp_diff",
+  "key": "06_it_vs_sp_diff",
+  "title": "it vs sp on (fw - bw) differences",
+  "question": "Q1",
+  "rationale": "Each language's own reversed version is subtracted window by window, removing its acoustic baseline: the cleanest native-vs-similar contrast.",
+  "train": {
+    "itdiff": "it",
+    "spdiff": "sp"
+  },
+  "tests": {
+    "diff": {
+      "itdiff": "it",
+      "spdiff": "sp"
+    }
+  },
+  "features": "base",
+  "windows": "all",
+  "transform": "diff",
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "loso",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

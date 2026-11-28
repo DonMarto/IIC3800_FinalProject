@@ -1,0 +1,31 @@
+{
+  "id": 11,
+  "name": "it_vs_sp_post",
+  "key": "11_it_vs_sp_post",
+  "title": "it vs sp (fw), post-stimulus windows only",
+  "question": "Q1",
+  "rationale": "Pre-stimulus windows carry no stimulus information and dilute the decision.",
+  "train": {
+    "itfw": "it",
+    "spfw": "sp"
+  },
+  "tests": {
+    "fw": {
+      "itfw": "it",
+      "spfw": "sp"
+    }
+  },
+  "features": "base",
+  "windows": "post",
+  "transform": null,
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "loso",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

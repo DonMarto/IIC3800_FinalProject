@@ -1,0 +1,31 @@
+{
+ "id": 46,
+ "name": "spfw_vs_jafw_within",
+ "key": "46_spfw_vs_jafw_within",
+ "title": "spfw vs jafw, within-subject decoding",
+ "question": "Q4",
+ "rationale": "Scheme 30 for spfw vs jafw: similar vs unrecognisable non-native language (forward). Each subject separately, 5 contiguous time blocks, 0.5 s gap. Every condition is a separate recording, so read it against its control (scheme 47) and against scheme 30.",
+ "train": {
+  "spfw": "spfw",
+  "jafw": "jafw"
+ },
+ "tests": {
+  "pair": {
+   "spfw": "spfw",
+   "jafw": "jafw"
+  }
+ },
+ "features": "base",
+ "windows": "all",
+ "transform": null,
+ "time_labels": null,
+ "classifier": "lr",
+ "cv": "within",
+ "time_bins": null,
+ "models": [
+  "SDTF",
+  "SPLV",
+  "SDTF+SPLV"
+ ],
+ "n_permutations": 500
+}

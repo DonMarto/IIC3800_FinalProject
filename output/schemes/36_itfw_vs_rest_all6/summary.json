@@ -1,0 +1,16 @@
+{
+  "id": 36,
+  "key": "36_itfw_vs_rest_all6",
+  "title": "itfw vs the other 5 conditions (all 6 conditions)",
+  "question": "Q4",
+  "primary_test": "all",
+  "best_model": "SPLV",
+  "bacc": 0.530915,
+  "chance": 0.5,
+  "p": 0.027944111776447105,
+  "good": false,
+  "n_good": 0,
+  "other_good": [],
+  "seconds": 2.9133318999956828,
+  "headline": "SPLV all bacc=0.531 (chance 0.50), p=0.0279"
+}

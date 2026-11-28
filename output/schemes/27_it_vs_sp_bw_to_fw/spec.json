@@ -1,0 +1,35 @@
+{
+  "id": 27,
+  "name": "it_vs_sp_bw_to_fw",
+  "key": "27_it_vs_sp_bw_to_fw",
+  "title": "it vs sp: train bw only, test bw and fw",
+  "question": "Q1",
+  "rationale": "The only scheme trained on reversed speech alone: an acoustic it/sp classifier; symmetric check of scheme 2.",
+  "train": {
+    "itbw": "it",
+    "spbw": "sp"
+  },
+  "tests": {
+    "bw": {
+      "itbw": "it",
+      "spbw": "sp"
+    },
+    "fw": {
+      "itfw": "it",
+      "spfw": "sp"
+    }
+  },
+  "features": "base",
+  "windows": "all",
+  "transform": null,
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "loso",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

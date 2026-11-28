@@ -1,0 +1,31 @@
+{
+  "id": 47,
+  "name": "spfw_vs_jafw_within_pre2post",
+  "key": "47_spfw_vs_jafw_within_pre2post",
+  "title": "Control for 46: spfw vs jafw, within-subject, train pre, test post",
+  "question": "C",
+  "rationale": "As scheme 31: trained only on pre-stimulus windows (recording identity, no stimulus) and tested post-stimulus. Accuracy close to scheme 46 means its within-subject score reflects the recording rather than the stimulus.",
+  "train": {
+    "spfw": "spfw",
+    "jafw": "jafw"
+  },
+  "tests": {
+    "pair": {
+      "spfw": "spfw",
+      "jafw": "jafw"
+    }
+  },
+  "features": "base",
+  "windows": "all",
+  "transform": null,
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "pre2post",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

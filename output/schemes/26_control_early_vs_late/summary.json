@@ -1,0 +1,16 @@
+{
+  "id": 26,
+  "key": "26_control_early_vs_late",
+  "title": "Control: early (0-1 s) vs late (2-3 s) windows",
+  "question": "C",
+  "primary_test": "fw",
+  "best_model": "SDTF",
+  "bacc": 0.6073814285714285,
+  "chance": 0.5,
+  "p": 0.001996007984031936,
+  "good": true,
+  "n_good": 1,
+  "other_good": [],
+  "seconds": 1.5635508999985177,
+  "headline": "SDTF fw bacc=0.607 (chance 0.50), p=0.002"
+}

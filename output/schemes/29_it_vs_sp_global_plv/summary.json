@@ -1,0 +1,16 @@
+{
+  "id": 29,
+  "key": "29_it_vs_sp_global_plv",
+  "title": "it vs sp (fw), global PLV",
+  "question": "Q1",
+  "primary_test": "fw",
+  "best_model": "SPLV",
+  "bacc": 0.5,
+  "chance": 0.5,
+  "p": 0.6806387225548902,
+  "good": false,
+  "n_good": 0,
+  "other_good": [],
+  "seconds": 0.08036729999003,
+  "headline": "SPLV fw bacc=0.500 (chance 0.50), p=0.681"
+}

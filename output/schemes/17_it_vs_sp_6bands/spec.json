@@ -1,0 +1,31 @@
+{
+  "id": 17,
+  "name": "it_vs_sp_6bands",
+  "key": "17_it_vs_sp_6bands",
+  "title": "it vs sp (fw), 6 bands",
+  "question": "Q1",
+  "rationale": "Theta split at 6 Hz (syllable-rate tracking), beta split at 20 Hz.",
+  "train": {
+    "itfw": "it",
+    "spfw": "sp"
+  },
+  "tests": {
+    "fw": {
+      "itfw": "it",
+      "spfw": "sp"
+    }
+  },
+  "features": "fine",
+  "windows": "all",
+  "transform": null,
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "loso",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

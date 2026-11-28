@@ -1,0 +1,44 @@
+{
+  "problem": "fw_vs_bw",
+  "model": "SDTF",
+  "n_windows": 37884,
+  "n_features": 100,
+  "n_subjects": 14,
+  "chance": 0.5,
+  "accuracy": 0.5191385714285713,
+  "accuracy_sd": 0.04898760092060075,
+  "accuracy_pooled": 0.5191373666983423,
+  "f1_macro": 0.5189553091266788,
+  "f1_macro_folds": 0.49782857142857134,
+  "best_C": {
+    "0.001": 14
+  },
+  "confusion_matrix": [
+    [
+      10202,
+      8740
+    ],
+    [
+      9477,
+      9465
+    ]
+  ],
+  "labels": [
+    "fw",
+    "bw"
+  ],
+  "auc": 0.5358014285714287,
+  "auc_pooled": 0.5274341205353976,
+  "accuracy_it": 0.5158371428571428,
+  "f1_macro_it": 0.5155752466426956,
+  "accuracy_sp": 0.5643007142857144,
+  "f1_macro_sp": 0.5641252083695782,
+  "accuracy_ja": 0.4772728571428572,
+  "f1_macro_ja": 0.47715560839134186,
+  "n_permutations": 1000,
+  "null_mean": 0.49969192799070844,
+  "p_permutation": 0.054945054945054944,
+  "p_permutation_it": 0.22577422577422576,
+  "p_permutation_sp": 0.001998001998001998,
+  "p_permutation_ja": 0.8721278721278721
+}

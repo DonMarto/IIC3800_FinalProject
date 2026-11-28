@@ -1,0 +1,16 @@
+{
+  "id": 18,
+  "key": "18_it_vs_sp_lda",
+  "title": "it vs sp (fw), shrinkage LDA",
+  "question": "Q1",
+  "primary_test": "fw",
+  "best_model": "SPLV",
+  "bacc": 0.5192442857142857,
+  "chance": 0.5,
+  "p": 0.18163672654690619,
+  "good": false,
+  "n_good": 0,
+  "other_good": [],
+  "seconds": 1.987132100010058,
+  "headline": "SPLV fw bacc=0.519 (chance 0.50), p=0.182"
+}

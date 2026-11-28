@@ -1,0 +1,45 @@
+{
+ "n_test": 6,
+ "accuracy": 1.0,
+ "balanced_accuracy": 1.0,
+ "auc": 1.0,
+ "per_subject_accuracy": {
+  "01": 1.0,
+  "14": 1.0,
+  "16": 1.0
+ },
+ "model": "braingb",
+ "variant": "finetuned",
+ "measure": "both",
+ "level": "subject",
+ "space": "roi",
+ "split": "fixed",
+ "seed": 1,
+ "seconds": 1.1,
+ "n_train": 18,
+ "n_val": 4,
+ "n_edges": 20,
+ "n_nodes": 5,
+ "epochs_run": 35,
+ "config": {
+  "batch_size": 16,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "hidden_dim": 360,
+  "n_GNN_layers": 2,
+  "pooling": "concat",
+  "gcn_mp_type": "weighted_sum",
+  "edge_emb_dim": 256,
+  "bucket_sz": 0.05,
+  "epochs": 200,
+  "warmup_epochs": 0,
+  "lr_backbone": 5e-05,
+  "patience": 20
+ },
+ "test_subjects": [
+  "14",
+  "16",
+  "01"
+ ],
+ "trainable_params": 584946
+}

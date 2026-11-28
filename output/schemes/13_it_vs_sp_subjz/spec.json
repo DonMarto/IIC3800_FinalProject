@@ -1,0 +1,31 @@
+{
+  "id": 13,
+  "name": "it_vs_sp_subjz",
+  "key": "13_it_vs_sp_subjz",
+  "title": "it vs sp (fw), per-subject z-scoring",
+  "question": "Q1",
+  "rationale": "Each subject's features are z-scored over all its (unlabelled) windows, removing between-subject scale differences, the main LOSO obstacle.",
+  "train": {
+    "itfw": "it",
+    "spfw": "sp"
+  },
+  "tests": {
+    "fw": {
+      "itfw": "it",
+      "spfw": "sp"
+    }
+  },
+  "features": "base",
+  "windows": "all",
+  "transform": "subject_z",
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "loso",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

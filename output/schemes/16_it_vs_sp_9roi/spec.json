@@ -1,0 +1,31 @@
+{
+  "id": 16,
+  "name": "it_vs_sp_9roi",
+  "key": "16_it_vs_sp_9roi",
+  "title": "it vs sp (fw), 9 ROIs",
+  "question": "Q1",
+  "rationale": "Adds occipital, left/right central and frontal-midline ROIs: auditory and language areas extend beyond the 5 ROIs.",
+  "train": {
+    "itfw": "it",
+    "spfw": "sp"
+  },
+  "tests": {
+    "fw": {
+      "itfw": "it",
+      "spfw": "sp"
+    }
+  },
+  "features": "extended",
+  "windows": "all",
+  "transform": null,
+  "time_labels": null,
+  "classifier": "lr",
+  "cv": "loso",
+  "time_bins": null,
+  "models": [
+    "SDTF",
+    "SPLV",
+    "SDTF+SPLV"
+  ],
+  "n_permutations": 500
+}

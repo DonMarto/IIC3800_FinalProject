@@ -1,0 +1,16 @@
+{
+  "id": 44,
+  "key": "44_itfw_vs_spbw_within_pre2post",
+  "title": "Control for 40: itfw vs spbw, within-subject, train pre, test post",
+  "question": "C",
+  "primary_test": "pair",
+  "best_model": "SDTF",
+  "bacc": 0.6370238095238095,
+  "chance": 0.5,
+  "p": 0.001996007984031936,
+  "good": true,
+  "n_good": 2,
+  "other_good": [],
+  "seconds": 88.12380489998031,
+  "headline": "SDTF pair bacc=0.637 (chance 0.50), p=0.002"
+}

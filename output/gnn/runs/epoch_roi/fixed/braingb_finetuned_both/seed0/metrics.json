@@ -1,0 +1,47 @@
+{
+ "n_test": 185,
+ "accuracy": 0.4864864864864865,
+ "balanced_accuracy": 0.48410472183263203,
+ "auc": 0.47989714820009344,
+ "per_subject_accuracy": {
+  "01": 0.49122807017543857,
+  "14": 0.45161290322580644,
+  "16": 0.5151515151515151
+ },
+ "subject_vote_accuracy": 0.5,
+ "subject_vote_auc": 0.33333333333333337,
+ "model": "braingb",
+ "variant": "finetuned",
+ "measure": "both",
+ "level": "epoch",
+ "space": "roi",
+ "split": "fixed",
+ "seed": 0,
+ "seconds": 4.7,
+ "n_train": 574,
+ "n_val": 130,
+ "n_edges": 18,
+ "n_nodes": 5,
+ "epochs_run": 22,
+ "config": {
+  "batch_size": 32,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "hidden_dim": 360,
+  "n_GNN_layers": 2,
+  "pooling": "concat",
+  "gcn_mp_type": "weighted_sum",
+  "edge_emb_dim": 256,
+  "bucket_sz": 0.05,
+  "epochs": 80,
+  "warmup_epochs": 0,
+  "lr_backbone": 5e-05,
+  "patience": 20
+ },
+ "test_subjects": [
+  "14",
+  "16",
+  "01"
+ ],
+ "trainable_params": 590346
+}

@@ -1,0 +1,16 @@
+{
+  "id": 28,
+  "key": "28_six_class_best",
+  "title": "6-class, best representation",
+  "question": "Q4",
+  "primary_test": "all",
+  "best_model": "SDTF+SPLV",
+  "bacc": 0.18127000000000001,
+  "chance": 0.16666666666666666,
+  "p": 0.10978043912175649,
+  "good": false,
+  "n_good": 0,
+  "other_good": [],
+  "seconds": 2.703558299996075,
+  "headline": "SDTF+SPLV all bacc=0.181 (chance 0.17), p=0.11"
+}

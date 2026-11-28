@@ -1,0 +1,42 @@
+{
+ "n_test": 6,
+ "accuracy": 0.8333333333333334,
+ "balanced_accuracy": 0.8333333333333333,
+ "auc": 1.0,
+ "per_subject_accuracy": {
+  "10": 0.5,
+  "14": 1.0,
+  "18": 1.0
+ },
+ "model": "labram_b",
+ "variant": "finetuned",
+ "measure": "both",
+ "level": "subject",
+ "space": "channel",
+ "split": "triplet3",
+ "seed": 0,
+ "seconds": 103.3,
+ "n_train": 18,
+ "n_val": 4,
+ "n_edges": 1715,
+ "n_nodes": 129,
+ "epochs_run": 113,
+ "config": {
+  "lr": 0.001,
+  "weight_decay": 0.001,
+  "dropout": 0.4,
+  "hidden": 32,
+  "heads": 2,
+  "epochs": 200,
+  "warmup_epochs": 20,
+  "lr_backbone": 1e-05,
+  "patience": 20,
+  "batch_size": 4
+ },
+ "test_subjects": [
+  "10",
+  "14",
+  "18"
+ ],
+ "trainable_params": 978610
+}

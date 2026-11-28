@@ -1,0 +1,46 @@
+CONCLUSIONS (37 schemes, 10 ms windows, 14 subjects, leave-one-subject-out unless stated)
+
+Research questions. All listeners are native Italian speakers. Q1: does connectivity differ between the native language (it) and a similar
+unknown one (sp)? Q2: and an unrecognisable one (ja)? Q3: and between speech and non-speech (forward vs backward)? Q4: several at once.
+
+1. The pipeline works. Positive controls are decodable across subjects: pre- vs post-stimulus (24: 0.64, p=.002) and early vs late
+   stimulus period (26: SDTF 0.61, p=.002). Negative control it vs sp before stimulus onset is at chance (25: 0.51).
+
+2. Language identity (Q1, Q2, Q4) is NOT decodable across subjects. it vs sp (1, 2), it vs ja (3), sp vs ja (4), 3-class (5), 6-class
+   (28) and native vs foreign (20, 21) are all at or near chance, including with post-stimulus windows (11), baseline correction (12),
+   per-subject z-scoring (13), condition means (14), time bins (15), 9 ROIs (16), 6 bands (17), LDA (18), gradient boosting (19),
+   global PLV (29, 35), and training on backward speech (27). The best values (11, 13, 20: 0.54-0.58, p = .03-.05; one 0.5 s bin at
+   2.5-3.0 s in 15) are isolated, are not GOOD, and do not survive correction for the number of schemes tried.
+
+3. Within-subject it vs sp (30: 0.77, GOOD) is a recording confound, not language: a classifier trained only on PRE-stimulus windows
+   (when no language is playing) already reaches 0.68 on post-stimulus windows of the same subject (31). Each condition is a separate
+   recording, and recordings are identifiable from their connectivity regardless of the stimulus.
+
+4. Forward vs backward (Q3) is decodable for SPANISH only, and this is the one robust positive finding:
+     main analysis per language (SDTF): sp 0.56 (p=.002), it 0.52, ja 0.48
+     8  trained on sp only        -> sp 0.59 (p=.002); does not transfer to it or ja
+     10 trained on sp+ja          -> sp 0.57 (p=.002); it at chance (0.53, p=.06)
+     22 pooled, best repr.        -> sp 0.62 (p=.002, GOOD); it, ja 0.50
+     23 paired fw-bw differences  -> sp 0.65 (p=.002, GOOD); it 0.56, ja 0.47 (n.s.)
+     33 = 23, post-stimulus only  -> sp 0.68 (p=.002, GOOD): stronger once the stimulus is on
+     34 = 23, 6 bands             -> sp 0.61 (p=.002, GOOD): not tied to the band definition
+     32 = 23, pre-stimulus only   -> sp 0.55-0.57 (p=.09-.21, n.s.); it 0.60 for SDTF (p=.03), ja at chance
+   The effect replicates across classifiers, representations and band definitions, grows after onset and is absent before it, so it is
+   unlikely to be "luck" or a construction artefact. Caveats: the pre-stimulus control (32) is short (~1 s) and noisy (sd 0.22-0.31),
+   so it cannot exclude a recording difference as strongly as one would like; and only 14 subjects.
+
+5. Interpretation (tentative). Reversal changes connectivity measurably only for the language that is similar-but-unknown. For
+   Italian (native) and Japanese (unrecognisable), forward and backward are not distinguishable from these features. One reading is
+   that forward Spanish engages partial lexical/phonological matching against Italian that backward Spanish does not, while
+   Japanese offers little to match in either direction. But a pure intelligibility account would predict the LARGEST effect for
+   Italian (fully intelligible forward, unintelligible backward), and Italian shows none.
+   That last point argues for caution: the result is specific and replicated, but its mechanism is not established by these data.
+
+6. Added schemes. 36 (itfw vs the other five conditions): at chance (best SPLV 0.53, p=.03; SDTF 0.48, SDTF+SPLV 0.50); the
+   condition scores rank no condition as more "native-forward-like" than another. 37 (6 x 6 matrix, one-vs-rest model per
+   condition, 10 held-out triplets): no one-vs-rest model is GOOD (best SDTF spfw 0.54, p=.01). Read row-centred (whole-row
+   shifts on new subjects are not discrimination), the only consistent structure is again Spanish: the SDTF spfw model says
+   "spfw" more for spfw (+0.06) and less for spbw (-0.07), and the spbw model says "spbw" less for spfw. ~2 of 36 cells are
+   expected at p<.05 by chance; 5-9 per model are found, mostly isolated.
+
+Fixes during the run: 20 and 21 were rerun with class-balanced weights (their 1:2 classes had made the permutation null degenerate).

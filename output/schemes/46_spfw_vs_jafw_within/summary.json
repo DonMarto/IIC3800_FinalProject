@@ -1,0 +1,16 @@
+{
+ "id": 46,
+ "key": "46_spfw_vs_jafw_within",
+ "title": "spfw vs jafw, within-subject decoding",
+ "question": "Q4",
+ "primary_test": "pair",
+ "best_model": "SDTF+SPLV",
+ "bacc": 0.7496258503401362,
+ "chance": 0.5,
+ "p": 0.001996007984031936,
+ "good": true,
+ "n_good": 3,
+ "other_good": [],
+ "seconds": 220.99271859996952,
+ "headline": "SDTF+SPLV pair bacc=0.750 (chance 0.50), p=0.002"
+}
