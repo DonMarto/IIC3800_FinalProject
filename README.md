@@ -2,7 +2,7 @@
 
 Proyecto final IIC3800. Clasificación de condiciones de escucha (italiano, español y japonés, al derecho y al revés)
 a partir de conectividad de EEG (PLV y DTF), con regresión logística y redes neuronales de grafos (GATv2, HeteroGAT,
-BrainGB) y LaBraM.
+BrainGB) y LaBraM. Cualqueir problema con su ejecución, consultar a m.alcantara@uc.cl
 
 Este proyecto se realizó con uso de Claude Code (Opus 5.5, esfuerzo medio) para la elaboración de código. La formulación
 teórica de las diferentes partes del proyecto, planteamiento de las hipótesis, y posibles interpretaciones se realizaron
@@ -146,7 +146,8 @@ estructura (lean el mismo tipo de datos, tengan los mismos supuestos, etc.). Est
 
 Esto significa que todos los otros archivos en ncc_utils, así como los jupyter notebooks fueron usados para versiones 
 anteriores del proyecto. Se mantienen en el proyecto por completitud, pero no fueron ejecutadas ni utilizadas para 
-los resultados del informe final.
+los resultados del informe final. Mayor detalle de los archivos se encuentra en el README de ncc_utils, así como
+en los docstrings de cada archivo por separado.
 
 
 ### `ncc_utils/` (no usados para el batch final)
